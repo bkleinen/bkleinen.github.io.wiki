@@ -1,1 +1,1 @@
-Welcome to the bkleinen.github.io wiki!
+Currently this is just a test field to work with github wikis.
