@@ -13,15 +13,21 @@ empty so 1-2 people could come for longer consultations during that
 time, but if there's someone already in my office, you might have to 
 wait a bit.
 
-|Date & Time            |             |Name            |
-|:----------            |             |:---            |
-|Di, 4.11. 16:00-16:20  |             | your name here |
-|Di, 4.11. 16:20-16:40  |             |                |
-|Mi, 5.11. 12.45-13:45  |office hours |                |
-|Di, 11.11. 14:00-14:20 |             | your name here |
-|Mi, 12.11. 12.45-13:45 |office hours |                |
-|Mi, 12.11. 16:00-16:20 |             | your name here |
-|Mi, 12.11. 16:20-16:40 |             | your name here |
+
+
+
+
+
+|Time|Comment|Name|
+|:--|:--|:--|:--|
+|Di, 4.11. 16:00-16:20  |             |your name here |
+|Di, 4.11. 16:20-16:40  |             |               |
+|Mi, 5.11. 12.45-13:45  |office hours |               |
+|Di, 11.11. 14:00-14:20 |             |your name here |
+|Mi, 12.11. 12.45-13:45 |office hours |               |
+|Mi, 12.11. 16:00-16:20 |             |your name here |
+|Mi, 12.11. 16:20-16:40 |             |your name here |
 
 
 ... and more slots to come.
+
