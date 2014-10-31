@@ -26,7 +26,7 @@ wait a bit.
 |Di, 11.11. 14:00-14:20 |             |your name here |
 |Mi, 12.11. 12.45-13:45 |office hours |               |
 |Mi, 12.11. 16:00-16:20 |             |Sarah Schölzel, Malte Benewitz|
-|Mi, 12.11. 16:20-16:40 |             |your name here |
+|Mi, 12.11. 16:20-16:40 |             |Nadine Kost |
 
 
 ... and more slots to come.
