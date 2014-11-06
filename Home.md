@@ -24,7 +24,7 @@ wait a bit.
 |Week 47|||
 |Mo, 17.11. 13:00-13:30  |             |your name here |
 |Mo, 17.11. 13:30-14:00  |             |your name here |
-|Di, 18.11. 15:00-15:30  |             |your name here |
+|Di, 18.11. 15:00-15:30  |             |Andrew Tristan |
 |Di, 18.11. 15:30-16:00  |             |               |
 |Mi, 19.11. 15.45-16:45  |office hours - later than usual! |               |
 
