@@ -22,7 +22,7 @@ wait a bit.
 |Mi, 12.11. 16:00-16:20 |             |Sarah Schölzel, Malte Benewitz|
 |Mi, 12.11. 16:20-16:40 |             |Nadine Kost |
 |Week 47|||
-|Mo, 17.11. 13:00-13:30  |             |your name here |
+|Mo, 17.11. 13:00-13:30  |             |Florian Wokurka |
 |Mo, 17.11. 13:30-14:00  |             |your name here |
 |Di, 18.11. 15:00-15:30  |             |Andrew Tristan |
 |Di, 18.11. 15:30-16:00  |             |               |
