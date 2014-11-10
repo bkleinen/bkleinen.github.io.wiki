@@ -1,6 +1,6 @@
-This wiki page is here to ease coordinating appointments with bachelor and master students and those of the class WT1 Web Applications to talk about the presentations.
+This wiki page is here to ease coordinating appointments with bachelor and master students and others (Independent Courseworks, Presentations).
 
-Just enter your name in the table, initals, nicks or first names are ok.
+Just enter your name in the table; initals, nicks or first names are ok.
 
 If you can't make it to the appointment, please remove your name and
 send me an email if it's shorter than 24h notice.
@@ -18,7 +18,7 @@ wait a bit.
 |Time|Comment|Name|
 |:--|:--|:--|:--|
 |Di, 11.11. 14:00-14:20 |             |Raffael Knoll |
-|Mi, 12.11. 12.45-13:45 |office hours |Ruzbeh Resaei |
+|Mi, 12.11. 12.45-13:45 |office hours (2) |Ruzbeh Resaei |
 |Mi, 12.11. 16:00-16:20 |             |Sarah Schölzel, Malte Benewitz|
 |Mi, 12.11. 16:20-16:40 |             |Nadine Kost |
 |Week 47|||
@@ -26,7 +26,7 @@ wait a bit.
 |Mo, 17.11. 13:30-14:00  |             |Patrick Sturm |
 |Di, 18.11. 15:00-15:30  |             |Andrew Tristan |
 |Di, 18.11. 15:30-16:00  |             |               |
-|Mi, 19.11. 15.45-16:45  |office hours - later than usual! |               |
+|Mi, 19.11. 15.45-16:45  |office hours (2) - later than usual! |               |
 
 
 ... and more slots to come.
