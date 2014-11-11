@@ -26,7 +26,7 @@ wait a bit.
 |Mo, 17.11. 13:00-13:30  |             |Florian Wokurka |
 |Mo, 17.11. 13:30-14:00  |             |Patrick Sturm |
 |Di, 18.11. 15:00-15:30  |             |Andrew Tristan |
-|Di, 18.11. 15:30-16:00  |             |               |
+|Di, 18.11. 15:30-16:00  |             |Dominic Böhler |
 |Mi, 19.11. 15.45-16:45  |office hours (2) - later than usual! |               |
 
 
