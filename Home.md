@@ -21,6 +21,7 @@ wait a bit.
 |Mi, 12.11. 12.45-13:45 |office hours (2) |Ruzbeh Resaei |
 |Mi, 12.11. 16:00-16:20 |             |Sarah Schölzel, Malte Benewitz|
 |Mi, 12.11. 16:20-16:40 |             |Nadine Kost |
+|Mi, 12.11. 16:40-17:00 |             | ...|
 |Week 47|||
 |Mo, 17.11. 13:00-13:30  |             |Florian Wokurka |
 |Mo, 17.11. 13:30-14:00  |             |Patrick Sturm |
