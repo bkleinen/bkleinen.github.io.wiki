@@ -27,7 +27,7 @@ wait a bit.
 |Mo, 17.11. 13:30-14:00  |             |Patrick Sturm |
 |Di, 18.11. 15:00-15:30  |             |Andrew Tristan |
 |Di, 18.11. 15:30-16:00  |             |Dominic Böhler |
-|Mi, 19.11. 15.45-16:45  |office hours (2) - later than usual! |Patricia Kopecki, Georgi Steffenhagen (one slot free)              |
+|Mi, 19.11. 15.45-16:45  |office hours (2) - later than usual! |Patricia Kopecki, Georgi Steffenhagen; Malte Bennewitz, (Sarah Schölzel)              |
 |Week 48|||
 |Di, 25.11. 14:00-14:20  |             | (free)         |
 |Mi, 26.11. 12.45-13:45  |office hours | (2 slots free) |
