@@ -27,7 +27,7 @@ wait a bit.
 |Week 48|||
 |Di, 25.11. 14:00-14:20  |             | |
 |Mi, 26.11. 12.45-13:45  |office hours | (2 slots free) |
-|Do, 27.11. 15.45-16:05  |             | Stefan Nieke |
+|Do, 27.11. 15.45-16:05  |             | Stefan Nieke (rufe an aus Brasilien) |
 |Do, 27.11. 16:05-16:25  |             | ( free) |
 |Week 49|||
 |Mi, 03.12. 12.45-13:45  |office hours | (2 slots free) |
