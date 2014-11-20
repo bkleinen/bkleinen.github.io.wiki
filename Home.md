@@ -26,7 +26,7 @@ wait a bit.
 |Do, 20.11. 15.45-16:05  |
 |Week 48|||
 |Di, 25.11. 14:00-14:20  |             | |
-|Mi, 26.11. 11:30-12:30 (earlier than usual!)  |office hours |Ludwig Dohrmann und Markus Föllmer |
+|Mi, 26.11. 11:30-12:30 (earlier than usual!)  |office hours |Ludwig Dohrmann und Markus Föllmer; Christoph Franke und Manuel Rother |
 |Do, 27.11. 15.45-16:05  |             | Stefan Nieke (rufe an aus Brasilien) |
 |Week 49|||
 |Mi, 03.12. 12.45-13:45  |office hours | (2 slots free) |
