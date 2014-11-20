@@ -23,10 +23,10 @@ wait a bit.
 |Di, 18.11. 15:00-15:30  |             |Andrew Tristan |
 |Di, 18.11. 15:30-16:00  |             |Dominic Böhler |
 |Mi, 19.11. 15.45-16:45  |office hours (2) - later than usual! |Patricia Kopecki, Georgi Steffenhagen; Malte Bennewitz, (Sarah Schölzel)              |
-|Do, 20.11. 15.45-16:05  ||Ludwig Dohrmann und Markus Föllmer |
+|Do, 20.11. 15.45-16:05  |
 |Week 48|||
 |Di, 25.11. 14:00-14:20  |             | |
-|Mi, 26.11. 11:30-12:30 (earlier than usual!)  |office hours | (2 slots free) |
+|Mi, 26.11. 11:30-12:30 (earlier than usual!)  |office hours | (2 slots free) ||Ludwig Dohrmann und Markus Föllmer |
 |Do, 27.11. 15.45-16:05  |             | Stefan Nieke (rufe an aus Brasilien) |
 |Week 49|||
 |Mi, 03.12. 12.45-13:45  |office hours | (2 slots free) |
