@@ -25,7 +25,7 @@ wait a bit.
 |Mi, 19.11. 15.45-16:45  |office hours (2) - later than usual! |Patricia Kopecki, Georgi Steffenhagen; Malte Bennewitz, (Sarah Schölzel)              |
 |Do, 20.11. 15.45-16:05  |
 |Week 48|||
-|Di, 25.11. 14:00-14:20  |             | |
+|Di, 25.11. 14:00-14:20  |             |Ruzbeh Resaei|
 |Mi, 26.11. 11:30-12:30 (earlier than usual!)  |office hours |Ludwig Dohrmann und Markus Föllmer; Christoph Franke und Manuel Rother |
 |Do, 27.11. 15.45-16:05  |             | Stefan Nieke (rufe an aus Brasilien) |
 |Week 49|||
