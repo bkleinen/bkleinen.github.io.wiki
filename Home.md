@@ -30,7 +30,7 @@ wait a bit.
 |Do, 27.11. 15.45-16:05  |             | Stefan Nieke (rufe an aus Brasilien) |
 |Week 49|||
 |Mi, 03.12. 12.45-13:45  |office hours | (2 slots free) |
-|Do, 04.12. 15.45-16:05  |             | ( free) |
+|Do, 04.12. 15.45-16:05  |             | Patrick Sturm |
 |Do, 04.12. 16:05-16:25  |             | Lars Görlitzer, Pascal Pflüger |
 
 
