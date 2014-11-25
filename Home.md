@@ -29,7 +29,6 @@ wait a bit.
 |Mi, 10.12. 12.45-13:45  |office hours | (2 slots free) |
 |Do, 11.12. 15.45-16:05  |             | |
 |Do, 11.12. 16:05-16:25  |             |  |
-Pascal Pflüger |
 |Week 51|||
 |Mi, 17.12. 12.45-13:45  |office hours | (2 slots free) |
 
