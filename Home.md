@@ -26,7 +26,7 @@ wait a bit.
 |Do, 04.12. 15.45-16:05  |             |  |
 |Do, 04.12. 16:05-16:25  |             | Lars Görlitzer, Pascal Pflüger |
 |Week 50|||
-|Mi, 10.12. 12.45-13:45  |office hours | Patrick Sturm |
+|Mi, 10.12. 12.45-13:45  |office hours | Patrick Sturm  (1 slots free)|
 |Do, 11.12. 15.45-16:05  |             | |
 |Do, 11.12. 16:05-16:25  |             |  |
 |Week 51|||
