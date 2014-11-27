@@ -24,7 +24,7 @@ wait a bit.
 |Week 49|||
 |Mi, 03.12. 12.45-13:45  |office hours | Florian Wokurka  (1 slots free) |
 |Do, 04.12. 15.45-16:05  |             |  |
-|Do, 04.12. 16:05-16:25  |             | Lars Görlitzer, Pascal Pflüger |
+|Do, 04.12. 16:05-16:25  |             |  |
 |Week 50|||
 |Mi, 10.12. 12.45-13:45  |office hours | Patrick Sturm  (1 slots free)|
 |Do, 11.12. 15.45-16:05  |             | |
