@@ -30,7 +30,7 @@ wait a bit.
 |Do, 11.12. 15.45-16:05  |             | |
 |Do, 11.12. 16:05-16:25  |             |  |
 |Week 51|||
-|Mi, 17.12. 12.45-13:45  |office hours | (2 slots free) |
+|Mi, 17.12. 12.45-13:45  |office hours | Tom Gnepper und Dmitry Ignatiev (1 slot free) |
 
 
 
