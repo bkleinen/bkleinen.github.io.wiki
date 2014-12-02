@@ -22,7 +22,6 @@ wait a bit.
 |Mi, 26.11. 11:30-12:30 (earlier than usual!)  |office hours |Ludwig Dohrmann und Markus Föllmer; Christoph Franke und Manuel Rother |
 |Do, 27.11. 15.45-16:05  |             | Stefan Nieke (rufe an aus Brasilien) |
 |Week 49|||
-|Di, 02.12. 14:00-14:20  |             |Raffael Knoll |
 |Mi, 03.12. 12.45-13:45  |office hours | Florian Wokurka ; Andrew Tristan |
 |Do, 04.12. 15.45-16:05  |             |  |
 |Do, 04.12. 16:05-16:25  |             |  |
