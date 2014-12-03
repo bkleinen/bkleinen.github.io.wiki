@@ -24,9 +24,9 @@ wait a bit.
 |Week 49|||
 |Mi, 03.12. 12.45-13:45  |office hours | Florian Wokurka ; Andrew Tristan |
 |Do, 04.12. 15.45-16:05  |             | Raffael Knoll |
-|Do, 04.12. 16:05-16:25  |             |  |
+|Do, 04.12. 16:05-16:25  |             | Stefan Schwartze und René Bannat |
 |Week 50|||
-|Mi, 10.12. 12.45-13:45  |office hours | Patrick Sturm ; Stefan Schwartze und René Bannat;|
+|Mi, 10.12. 12.45-13:45  |office hours | Patrick Sturm (1 Slot free)|
 |Do, 11.12. 15.45-16:05  |             | |
 |Do, 11.12. 16:05-16:25  |             |  |
 |Week 51|||
