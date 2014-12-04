@@ -27,8 +27,6 @@ wait a bit.
 |Do, 04.12. 16:05-16:25  |             | Stefan Schwartze und René Bannat |
 |Week 50|||
 |Mi, 10.12. 12.45-13:45  |office hours | Patrick Sturm (1 Slot free)|
-|Do, 11.12. 15.45-16:05  |             | |
-|Do, 11.12. 16:05-16:25  |             |  |
 |Week 51|||
 |Mi, 17.12. 12.45-13:45  |office hours | Tom Gnepper und Dmitry Ignatiev (1 slot free) |
 falls Sie in der letzten Woche noch Slots brauchen, bitte eine kurze email - ich bin ab 18.12. weg (geplante Krankheit).
