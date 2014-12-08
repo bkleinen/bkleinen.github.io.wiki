@@ -28,7 +28,7 @@ wait a bit.
 |Week 50|||
 |Mi, 10.12. 12.45-13:45  |office hours | Patrick Sturm (1 Slot free)|
 |Week 51|||
-|Mi, 17.12. 12.45-13:45  |office hours | Tom Gnepper und Dmitry Ignatiev (1 slot free) |
+|Mi, 17.12. 12.45-13:45  |office hours | Tom Gnepper und Dmitry Ignatiev, Stefan Nieke (rufe an aus Brasilien) |
 |Week 02|||
 |Mi, 07.01. 12.45-13:45  |office hours | Gregor Jahn, Johannes Dirr [meteor talk] (1 slot free) |
 falls Sie in der letzten Woche noch Slots brauchen, bitte eine kurze email - ich bin ab 18.12. weg (geplante Krankheit).
