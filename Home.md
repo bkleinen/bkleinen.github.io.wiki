@@ -26,7 +26,7 @@ wait a bit.
 |Do, 04.12. 15.45-16:05  |             | Raffael Knoll |
 |Do, 04.12. 16:05-16:25  |             | Stefan Schwartze und René Bannat |
 |Week 50|||
-|Mi, 10.12. 12.45-13:45  |office hours | Patrick Sturm (1 Slot free)|
+|Mi, 10.12. 12.45-13:45  |office hours | Patrick Sturm; Raffael Knoll|
 |Week 51|||
 |Mi, 17.12. 12.45-13:45  |office hours | Tom Gnepper und Dmitry Ignatiev, Stefan Nieke (rufe an aus Brasilien) |
 |Week 02|||
