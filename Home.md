@@ -17,21 +17,14 @@ wait a bit.
 
 |Time|Comment|Name|
 |:--|:--|:--|:--|
-|Week 48|||
-|Di, 25.11. 14:00-14:20  |             |Ruzbeh Resaei|
-|Mi, 26.11. 11:30-12:30 (earlier than usual!)  |office hours |Ludwig Dohrmann und Markus Föllmer; Christoph Franke und Manuel Rother |
-|Do, 27.11. 15.45-16:05  |             | Stefan Nieke (rufe an aus Brasilien) |
-|Week 49|||
-|Mi, 03.12. 12.45-13:45  |office hours | Florian Wokurka ; Andrew Tristan |
-|Do, 04.12. 15.45-16:05  |             | Raffael Knoll |
-|Do, 04.12. 16:05-16:25  |             | Stefan Schwartze und René Bannat |
-|Week 50|||
-|Mi, 10.12. 12.45-13:45  |office hours | Patrick Sturm; Raffael Knoll|
+
 |Week 51|||
+|Di, 16.12. 14:00-14:20 |||
+|Di, 16.12. 14:20-14:40 |||
+|Di, 16.12. 14:40-15:00 |||
 |Mi, 17.12. 12.45-13:45  |office hours | Tom Gnepper und Dmitry Ignatiev, Stefan Nieke (rufe an aus Brasilien) |
 |Week 02|||
 |Mi, 07.01. 12.45-13:45  |office hours | Gregor Jahn, Johannes Dirr [meteor talk] (1 slot free) |
-falls Sie in der letzten Woche noch Slots brauchen, bitte eine kurze email - ich bin ab 18.12. weg (geplante Krankheit).
 
 
 
@@ -56,4 +49,14 @@ History
 |Di, 18.11. 15:30-16:00  |             |Dominic Böhler |
 |Mi, 19.11. 15.45-16:45  |office hours (2) - later than usual! |Patricia Kopecki, Georgi Steffenhagen; Malte Bennewitz, (Sarah Schölzel)              |
 |Do, 20.11. 15.45-16:05  |
+|Week 48|||
+|Di, 25.11. 14:00-14:20  |             |Ruzbeh Resaei|
+|Mi, 26.11. 11:30-12:30 (earlier than usual!)  |office hours |Ludwig Dohrmann und Markus Föllmer; Christoph Franke und Manuel Rother |
+|Do, 27.11. 15.45-16:05  |             | Stefan Nieke (rufe an aus Brasilien) |
+|Week 49|||
+|Mi, 03.12. 12.45-13:45  |office hours | Florian Wokurka ; Andrew Tristan |
+|Do, 04.12. 15.45-16:05  |             | Raffael Knoll |
+|Do, 04.12. 16:05-16:25  |             | Stefan Schwartze und René Bannat |
+|Week 50|||
+|Mi, 10.12. 12.45-13:45  |office hours | Patrick Sturm; Raffael Knoll|
 
