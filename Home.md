@@ -18,10 +18,10 @@ wait a bit.
 |Time|Comment|Name|
 |:--|:--|:--|:--|
 |Week 51|||
-|Di, 16.12. 15:00-15:20 |||
+|Di, 16.12. 15:00-15:20 | Tom Gnepper und Dmitry Ignatiev (AJAX) ||
 |Di, 16.12. 15:20-15:40 |||
 |Di, 16.12. 15:40-16:00 |||
-|Mi, 17.12. 12.45-13:45  |office hours | Tom Gnepper und Dmitry Ignatiev, Stefan Nieke (rufe an aus Brasilien) |
+|Mi, 17.12. 12.45-13:45  |office hours | Stefan Nieke (rufe an aus Brasilien) |
 |Week 02|||
 |Mi, 07.01. 12.45-13:45  |office hours | Gregor Jahn, Johannes Dirr [meteor talk] (1 slot free) |
 
