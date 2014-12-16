@@ -20,7 +20,7 @@ wait a bit.
 |Week 51|||
 |Di, 16.12. 15:00-15:20 || Tom Gnepper und Dmitry Ignatiev (AJAX) |
 |Di, 16.12. 15:20-15:40 ||Raffael Knoll|
-|Di, 16.12. 15:40-16:00 |||
+|Di, 16.12. 15:40-16:00 ||Saskia Kretsch
 |Mi, 17.12. 12.45-13:45  |office hours | Stefan Nieke (rufe an aus Brasilien) |
 |Week 02|||
 |Mi, 07.01. 12.45-13:45  |office hours | Gregor Jahn, Johannes Dirr [meteor talk] (1 slot free) |
