@@ -8,27 +8,33 @@ Also, please schedule your appointment more than a day ahead.
 
 All meetings will be in my office, WH-C 645.
 
-I've also added my regular office hours here, currently, they are rather
+I've also added my regular office hours here, as the end of semester is approaching, there's only one slot for longer consulations and you might have to wait a bit if other people come to see me.
+
+{% comment %}
+ currently, they are rather
 empty so 1-2 people could come for longer consultations during that
 time, but if there's someone already in my office, you might have to 
 wait a bit.
+{% endcomment %}
 
 (You need to be logged in to GitHub in order to edit this page)
 
 |Time|Comment|Name|
 |:--|:--|:--|:--|
-|Week 51|||
-|Di, 16.12. 15:00-15:20 || Tom Gnepper und Dmitry Ignatiev (AJAX) |
-|Di, 16.12. 15:20-15:40 ||Raffael Knoll|
-|Di, 16.12. 15:40-16:00 ||Saskia Kretsch
-|Mi, 17.12. 12.45-13:45  |office hours | Stefan Nieke (rufe an aus Brasilien) |
+
+
 |Week 02|||
 |Mi, 07.01. 12.45-13:45  |office hours | Gregor Jahn, Johannes Dirr [meteor talk] (1 slot free) |
+|Mi, 07.01. 15:45-16:05| free |
+|Do, 08.01. 15:45-16:05| free |
 
-
+|Week 03|||
+|Di, 13.01. 15:00-15:20 || free |
+|Mi, 14.01. 12.45-13:45  |office hours | free |
+|Mi, 14.01. 15:45-16:05| free |
+|Do, 15.01. 15:45-16:05| free |
 
 ... and more slots to come.
-
 
 
 History
@@ -58,4 +64,8 @@ History
 |Do, 04.12. 16:05-16:25  |             | Stefan Schwartze und René Bannat |
 |Week 50|||
 |Mi, 10.12. 12.45-13:45  |office hours | Patrick Sturm; Raffael Knoll|
-
+|Week 51|||
+|Di, 16.12. 15:00-15:20 || Tom Gnepper und Dmitry Ignatiev (AJAX) |
+|Di, 16.12. 15:20-15:40 ||Raffael Knoll|
+|Di, 16.12. 15:40-16:00 ||Saskia Kretsch
+|Mi, 17.12. 12.45-13:45  |office hours | Stefan Nieke (rufe an aus Brasilien) |
