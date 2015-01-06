@@ -21,8 +21,6 @@ wait a bit.
 
 |Time|Comment|Name|
 |:--|:--|:--|:--|
-
-
 |Week 02|||
 |Mi, 07.01. 12.45-13:45  |office hours | Gregor Jahn, Johannes Dirr [meteor talk] (1 slot free) |
 |Mi, 07.01. 15:45-16:05| free |
