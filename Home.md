@@ -21,17 +21,15 @@ wait a bit.
 
 |Time|Comment|Name|
 |:--|:--|:--|:--|
-
 |Week 02|||
 |Mi, 07.01. 12.45-13:45  |office hours | Gregor Jahn, Johannes Dirr [meteor talk] (1 slot free) |
 |Mi, 07.01. 15:45-16:05| free |
 |Do, 08.01. 15:45-16:05| free |
-
 |Week 03|||
 |Di, 13.01. 15:00-15:20 || free |
 |Mi, 14.01. 12.45-13:45  |office hours | free |
 |Mi, 14.01. 15:45-16:05| free |
-|Do, 15.01. 15:45-16:05|  | Florian Wokurka
+|Do, 15.01. 15:45-16:05|  | Florian Wokurka|
 
 ... and more slots to come.
 
