@@ -10,21 +10,23 @@ All meetings will be in my office, WH-C 645.
 
 I've also added my regular office hours here, as the end of semester is approaching, there's only one slot for longer consulations and you might have to wait a bit if other people come to see me.
 
-{% comment %}
+<!--
  currently, they are rather
 empty so 1-2 people could come for longer consultations during that
 time, but if there's someone already in my office, you might have to 
 wait a bit.
-{% endcomment %}
+-->
 
 (You need to be logged in to GitHub in order to edit this page)
 
 |Time|Comment|Name|
 |:--|:--|:--|:--|
+
 |Week 02|||
 |Mi, 07.01. 12.45-13:45  |office hours | Gregor Jahn, Johannes Dirr [meteor talk] (1 slot free) |
 |Mi, 07.01. 15:45-16:05| free |
 |Do, 08.01. 15:45-16:05| free |
+
 |Week 03|||
 |Di, 13.01. 15:00-15:20 || free |
 |Mi, 14.01. 12.45-13:45  |office hours | free |
