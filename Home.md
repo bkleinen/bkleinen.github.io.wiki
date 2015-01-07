@@ -26,7 +26,7 @@ wait a bit.
 |Mi, 07.01. 15:45-16:05| Bachelor thesis | Rouven Herzog
 |Do, 08.01. 15:45-16:05| free |
 |Week 03|||
-|Di, 13.01. 15:00-15:20 || free |
+|Di, 13.01. 15:00-15:20 || Paul Kujawa |
 |Mi, 14.01. 12.45-13:45  |office hours | free |
 |Mi, 14.01. 15:45-16:05| free |
 |Do, 15.01. 15:45-16:05|  | Florian Wokurka|
