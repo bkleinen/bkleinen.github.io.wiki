@@ -27,9 +27,10 @@ wait a bit.
 |Do, 08.01. 15:45-16:05| free |
 |Week 03|||
 |Di, 13.01. 15:00-15:20 || Paul Kujawa |
-|Mi, 14.01. 12.45-13:45  |office hours | free |
-|Mi, 14.01. 15:45-16:05| free |
+|Di, 13.01. 15:20-15:40 || free |
+|Mi, 14.01. 12.45-13:45  | <font color = "red" style="font-weight:bold"> no office hours!</font> |  |
 |Do, 15.01. 15:45-16:05|  | Florian Wokurka|
+|Do, 15.01. 16:05-16:25|  | free|
 
 ... and more slots to come.
 
