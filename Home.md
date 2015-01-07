@@ -23,7 +23,7 @@ wait a bit.
 |:--|:--|:--|:--|
 |Week 02|||
 |Mi, 07.01. 12.45-13:45  |office hours | Gregor Jahn, Johannes Dirr [meteor talk] (1 slot free) |
-|Mi, 07.01. 15:45-16:05| Rouven Herzog |
+|Mi, 07.01. 15:45-16:05| Bachelor thesis | Rouven Herzog
 |Do, 08.01. 15:45-16:05| free |
 |Week 03|||
 |Di, 13.01. 15:00-15:20 || free |
