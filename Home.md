@@ -21,16 +21,27 @@ wait a bit.
 
 |Time|Comment|Name|
 |:--|:--|:--|:--|
-|Week 02|||
-|Mi, 07.01. 12.45-13:45  |office hours | Gregor Jahn, Johannes Dirr [meteor talk] (1 slot free) |
-|Mi, 07.01. 15:45-16:05| Bachelor thesis | Rouven Herzog
 |Week 03|||
 |Di, 13.01. 15:00-15:20 || Paul Kujawa |
 |Di, 13.01. 15:20-15:40 || Duc Ngo Viet |
-|Mi, 14.01. 12.45-13:45  | <font color = "red" style="font-weight:bold"> no office hours!</font> |  |
-|Do, 15.01. 15:45-16:05|  | Florian Wokurka |
-|Do, 15.01. 16:05-16:25|  | Max Beier, Georgi Steffenhagen, Patricia Kopecki |
-
+|Di, 13.01. 15:30-15:50 ||  |
+|Di, 13.01. 15:50-16:10 ||  |
+|Mi, 14.01. 12.45-13:45 | <font color = "red" style="font-weight:bold"> no office hours!</font> |  |
+|Do, 15.01. 15:45-16:05 |  | Florian Wokurka |
+|Do, 15.01. 16:05-16:25 |  | Max Beier, Georgi Steffenhagen, Patricia Kopecki |
+|Do, 15.01. 16:30-16:50 |  | Sofia Kalaidopoulou |
+|Week 04|||
+|Di, 20.01. 14:00-14:20 |               |  |
+|Di, 20.01. 14:20-14:40 |               |  |
+|Mi, 21.01. 12.45-13:45 | office hours! |  |
+|Do, 22.01. 15:45-16:05 |               |  |
+|Do, 22.01. 16:05-16:25 |               |  |
+|Week 05|||
+|Di, 20.01. 15:00-15:20 |               |  |
+|Di, 20.01. 15:20-15:40 |               |  |
+|Mi, 21.01. 12.45-13:45 | office hours! |  |
+|Do, 22.01. 15:45-16:05 |               |  |
+|Do, 22.01. 16:05-16:25 |               |  |
 ... and more slots to come.
 
 
@@ -66,3 +77,6 @@ History
 |Di, 16.12. 15:20-15:40 ||Raffael Knoll|
 |Di, 16.12. 15:40-16:00 ||Saskia Kretsch
 |Mi, 17.12. 12.45-13:45  |office hours | Stefan Nieke (rufe an aus Brasilien) |
+|Week 02|||
+|Mi, 07.01. 12.45-13:45  |office hours | Gregor Jahn, Johannes Dirr [meteor talk] (1 slot free) |
+|Mi, 07.01. 15:45-16:05| Bachelor thesis | Rouven Herzog
