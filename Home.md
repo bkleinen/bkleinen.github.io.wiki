@@ -24,7 +24,7 @@ wait a bit.
 |Week 03|||
 |Di, 13.01. 15:00-15:20 || Paul Kujawa |
 |Di, 13.01. 15:20-15:40 || Duc Ngo Viet |
-|Di, 13.01. 15:30-15:50 ||  |
+|Di, 13.01. 15:30-15:50 ||  Richard Johannes |
 |Di, 13.01. 15:50-16:10 || Maximilian Beyer |
 |Mi, 14.01. 12.45-13:45 | <font color = "red" style="font-weight:bold"> no office hours!</font> |  |
 |Do, 15.01. 15:45-16:05 |  | Florian Wokurka |
