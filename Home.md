@@ -31,7 +31,7 @@ wait a bit.
 |Do, 15.01. 16:05-16:25 |  | Max Beier, Georgi Steffenhagen, Patricia Kopecki |
 |Do, 15.01. 16:30-16:50 |  | Sofia Kalaidopoulou |
 |Week 04|||
-|Di, 20.01. 14:00-14:20 |               |  |
+|Di, 20.01. 14:00-14:20 |               | Inggita Arundina |
 |Di, 20.01. 14:20-14:40 |               | Anne Körner, Igor Martens |
 |Mi, 21.01. 12.45-13:45 | office hours! |  |
 |Week 05|||
