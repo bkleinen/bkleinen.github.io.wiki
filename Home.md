@@ -28,7 +28,7 @@ wait a bit.
 |Di, 13.01. 15:50-16:10 || Maximilian Beyer |
 |Mi, 14.01. 12.45-13:45 | <font color = "red" style="font-weight:bold"> no office hours!</font> |  |
 |Do, 15.01. 15:45-16:05 |  | Florian Wokurka |
-|Do, 15.01. 16:05-16:25 |  | Max Beier, Georgi Steffenhagen, Patricia Kopecki |
+|Do, 15.01. 16:05-16:25 |  | Patricia Kopecki? - Felix Griewald, Christian Neubauer |
 |Do, 15.01. 16:30-16:50 |  | Sofia Kalaidopoulou |
 |Week 04|||
 |Di, 20.01. 14:00-14:20 |               | Inggita Arundina |
