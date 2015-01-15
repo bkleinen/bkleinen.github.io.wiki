@@ -33,6 +33,7 @@ wait a bit.
 |Week 04|||
 |Di, 20.01. 14:00-14:20 |               | Inggita Arundina |
 |Di, 20.01. 14:20-14:40 |               | Anne Körner, Igor Martens |
+|Di, 20.01. 14:40-15:00 |               | free |
 |Mi, 21.01. 12.45-13:45 | office hours! |  |
 |Week 05|||
 |Di, 27.01. 15:00-15:20 |               |  |
