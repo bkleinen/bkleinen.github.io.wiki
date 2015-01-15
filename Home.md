@@ -1,4 +1,4 @@
-This wiki page is here to ease coordinating appointments with bachelor and master students and others (Independent Courseworks, Presentations).
+This wiki page is here to ease coordinating appointments with bachelor and master students and others (Independent Courseworks, Presentations). [Back to my Homepage](http://bkleinen.github.io/)
 
 Just enter your name in the table; initals, nicks or first names are ok.
 
