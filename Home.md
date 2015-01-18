@@ -19,6 +19,8 @@ wait a bit.
 
 (You need to be logged in to GitHub in order to edit this page)
 
+Note: one slot is for one person. If there's two names, this is a group preparing a presentation - don't put your name to other names if you don't intent to share their subject!
+
 |Time|Comment|Name|
 |:--|:--|:--|:--|
 |Week 03|||
@@ -35,7 +37,8 @@ wait a bit.
 |Di, 20.01. 14:20-14:40 |               | Anne Körner, Igor Martens |
 |Di, 20.01. 14:40-15:00 |               | Kay Schoppe (Skype) |
 |Di, 20.01. 15:10-15:30 |               | Diego (node.js WTG2) |
-|Di, 20.01. 14:40-15:00 |               | Torsten Rüter, Stefan Keil |
+|Di, 20.01. 15:40-16:00 |               | Torsten Rüter|
+|Di, 20.01. 16:00-16:20 |               | Stefan Keil |
 |Mi, 21.01. 12.45-13:45 | office hours! | Patricia Kopecki, Georgi Steffenhagen - Sakti Reysaputra - Felix B.|
 |Week 05|||
 |Di, 27.01. 15:00-15:20 |               |  |
