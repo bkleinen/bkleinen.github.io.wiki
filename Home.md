@@ -1,3 +1,35 @@
+# Appointments
+Just put your name in a free slot. [Please read the Notes](#Notes). [Back to my Homepage](http://bkleinen.github.io/)
+Sorry, no more appointments in week 4! As of now, I'm talking to > 10 people about their theses, so unless someone cancels, I can't take on more thesis topics.
+
+|Time|Comment|Name|
+|:--|:--|:--|:--|
+|Week 03|||
+|Di, 13.01. 15:00-15:20 || Paul Kujawa |
+|Di, 13.01. 15:20-15:40 || Duc Ngo Viet |
+|Di, 13.01. 15:30-15:50 ||  Richard Johannes |
+|Di, 13.01. 15:50-16:10 || Maximilian Beyer |
+|Mi, 14.01. 12.45-13:45 | <font color = "red" style="font-weight:bold"> no office hours!</font> |  |
+|Do, 15.01. 15:45-16:05 |  | Florian Wokurka |
+|Do, 15.01. 16:05-16:25 |  | Patricia Kopecki? - Felix Griewald, Christian Neubauer |
+|Do, 15.01. 16:30-16:50 |  | Sofia Kalaidopoulou |
+|Week 04|||
+|Di, 20.01. 14:00-14:20 |               | Inggita Arundina |
+|Di, 20.01. 14:20-14:40 |               | Anne Körner, Igor Martens |
+|Di, 20.01. 14:40-15:00 |               | Kay Schoppe (Skype) |
+|Di, 20.01. 15:10-15:30 |               | Diego (node.js WTG2) |
+|Di, 20.01. 15:40-16:00 |               | Torsten Rüter|
+|Di, 20.01. 16:00-16:20 |               | Stefan Keil |
+|Mi, 21.01. 12.45-13:45 | office hours! | Patricia Kopecki, Georgi Steffenhagen - Sakti Reysaputra - Felix B.|
+|Week 05|||
+|Di, 27.01. 15:00-15:20 |               | free |
+|Di, 27.01. 15:20-15:40 |               | free |
+|Mi, 28.01. 12.45-13:45 | office hours! | free |
+|Do, 29.01. 15:45-16:05 |               | free |
+|Do, 29.01. 16:05-16:25 |               | free |
+... and more slots to come.
+
+# Notes
 This wiki page is here to ease coordinating appointments with bachelor and master students and others (Independent Courseworks, Presentations). [Back to my Homepage](http://bkleinen.github.io/)
 
 Just enter your name in the table; initals, nicks or first names are ok.
@@ -20,31 +52,3 @@ wait a bit.
 (You need to be logged in to GitHub in order to edit this page)
 
 Note: one slot is for one person. If there's two names, this is a group preparing a presentation - don't put your name to other names if you don't intent to share their subject!
-
-|Time|Comment|Name|
-|:--|:--|:--|:--|
-|Week 03|||
-|Di, 13.01. 15:00-15:20 || Paul Kujawa |
-|Di, 13.01. 15:20-15:40 || Duc Ngo Viet |
-|Di, 13.01. 15:30-15:50 ||  Richard Johannes |
-|Di, 13.01. 15:50-16:10 || Maximilian Beyer |
-|Mi, 14.01. 12.45-13:45 | <font color = "red" style="font-weight:bold"> no office hours!</font> |  |
-|Do, 15.01. 15:45-16:05 |  | Florian Wokurka |
-|Do, 15.01. 16:05-16:25 |  | Patricia Kopecki? - Felix Griewald, Christian Neubauer |
-|Do, 15.01. 16:30-16:50 |  | Sofia Kalaidopoulou |
-|Week 04|||
-|Di, 20.01. 14:00-14:20 |               | Inggita Arundina |
-|Di, 20.01. 14:20-14:40 |               | Anne Körner, Igor Martens |
-|Di, 20.01. 14:40-15:00 |               | Kay Schoppe (Skype) |
-|Di, 20.01. 15:10-15:30 |               | Diego (node.js WTG2) |
-|Di, 20.01. 15:40-16:00 |               | Torsten Rüter|
-|Di, 20.01. 16:00-16:20 |               | Stefan Keil |
-|Mi, 21.01. 12.45-13:45 | office hours! | Patricia Kopecki, Georgi Steffenhagen - Sakti Reysaputra - Felix B.|
-|Week 05|||
-|Di, 27.01. 15:00-15:20 |               |  |
-|Di, 27.01. 15:20-15:40 |               |  |
-|Mi, 28.01. 12.45-13:45 | office hours! |  |
-|Do, 29.01. 15:45-16:05 |               |  |
-|Do, 29.01. 16:05-16:25 |               |  |
-... and more slots to come.
-
