@@ -1,6 +1,7 @@
 # Appointments
-Just put your name in a free slot. [Please read the Notes](#Notes). [Back to my Homepage](http://bkleinen.github.io/)
-Sorry, no more appointments in week 4! As of now, I'm talking to > 10 people about their theses, so unless someone cancels, I can't take on more thesis topics.
+Just put your name in a free slot. [Please read the Notes](#notes)!
+<br/>[Back to my Homepage](http://bkleinen.github.io/)
+<br/>Sorry, no more appointments in week 4! As of now, I'm talking to > 10 people about their theses, so unless someone cancels, I can't take on more thesis topics.
 
 |Time|Comment|Name|
 |:--|:--|:--|:--|
