@@ -36,7 +36,7 @@ wait a bit.
 |Di, 20.01. 14:40-15:00 |               | Kay Schoppe (Skype) |
 |Di, 20.01. 15:10-15:30 |               | Diego (node.js WTG2) |
 |Di, 20.01. 14:40-15:00 |               | Torsten Rüter, Stefan Keil |
-|Mi, 21.01. 12.45-13:45 | office hours! | Patricia Kopecki, Georgi Steffenhagen - Sakti Reysaputra |
+|Mi, 21.01. 12.45-13:45 | office hours! | Patricia Kopecki, Georgi Steffenhagen - Sakti Reysaputra - Felix B.|
 |Week 05|||
 |Di, 27.01. 15:00-15:20 |               |  |
 |Di, 27.01. 15:20-15:40 |               |  |
