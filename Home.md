@@ -27,7 +27,7 @@ Just put your name in a free slot. [Please read the Notes](#notes)!
 |Di, 27.01. 15:20-15:40 |               | Rouven Herzog |
 |Mi, 28.01. 12.45-13:45 | office hours! | Jonas Hartweg (Skype) |
 |Do, 29.01. 15:45-16:05 |               | Inggita Arundina |
-|Do, 29.01. 16:05-16:25 |               | free |
+|Do, 29.01. 16:05-16:25 |               |Saskia Kretsch|
 ... and more slots to come.
 
 # Notes
