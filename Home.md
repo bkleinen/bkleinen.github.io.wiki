@@ -9,7 +9,7 @@ Just put your name in a free slot. [Please read the Notes](#notes)!
 |Mi, 28.01. 12.45-13:45 | office hours! | Jonas Hartweg (Skype) - Maximilian Ehlers - Tim Eulitz |
 |Mi, 28.01. 15:45-16:05 |               | Robert Wettstädt |
 |Mi, 28.01. 16:05-16:25 |               | Rouven Herzog |
-|Mi, 28.01. 16:25-16:55 |               | frei |
+|Mi, 28.01. 16:25-16:55 |               | Maximilian Beyer |
 |Do, 29.01. 15:45-16:05 |               | Inggita Arundina, Paul Kujawa |
 |Do, 29.01. 16:05-16:25 |               |Saskia Kretsch|
 
