@@ -12,6 +12,13 @@ Just put your name in a free slot. [Please read the Notes](#notes)!
 |Mi, 28.01. 16:25-16:55 |               | Maximilian Beyer |
 |Do, 29.01. 15:45-16:05 |               | Inggita Arundina, Paul Kujawa |
 |Do, 29.01. 16:05-16:25 |               |Saskia Kretsch|
+|Week 06|||
+|Di, 03.02.  14:00-14:20 | | frei |
+|Di, 03.02.  14:20-14:40 | | frei |
+|Mi, 04.02.  12:45-13:45 | office hours | no more slots here!|
+|Do, 05.02.  12:45-12:05 | | frei |
+|Do, 05.02.  13:05-13:25 | | frei |
+|Do, 05.02.  13:25-13:45 | | frei |
 
 ... and more slots to come.
 
