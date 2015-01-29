@@ -17,7 +17,7 @@ Just put your name in a free slot. [Please read the Notes](#notes)!
 |Di, 03.02.  14:20-14:40 | | Till Leinen |
 |Mi, 04.02.  12:45-13:45 | office hours | no more slots here!|
 |Do, 05.02.  12:45-13:05 | | FSW |
-|Do, 05.02.  13:05-13:25 | | frei |
+|Do, 05.02.  13:05-13:25 | | Dominic Böhler (Stuttgart -> Telefon) |
 |Do, 05.02.  13:25-13:45 | | frei |
 
 ... and more slots to come.
