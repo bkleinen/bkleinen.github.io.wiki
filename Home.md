@@ -18,7 +18,7 @@ Just put your name in a free slot. [Please read the Notes](#notes)!
 |Mi, 04.02.  12:45-13:45 | office hours | no more slots here!|
 |Do, 05.02.  12:45-13:05 | | FSW |
 |Do, 05.02.  13:05-13:25 | | Dominic Böhler (Stuttgart -> Telefon) |
-|Do, 05.02.  13:25-13:45 | | frei |
+|Do, 05.02.  13:25-13:45 | | Patrice Schwarz |
 
 ... and more slots to come.
 
