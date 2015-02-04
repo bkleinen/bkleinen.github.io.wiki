@@ -1,22 +1,20 @@
 # Appointments
 Just put your name in a free slot. [Please read the Notes](#notes)!
 <br/>[Back to my Homepage](http://bkleinen.github.io/)
-<br/>Sorry, no more appointments in week 4! As of now, I'm talking to > 10 people about their theses, so unless someone cancels, I can't take on more thesis topics.
+<br/>
+<font color = "red" style="font-weight:bold">Please Watch this repo
+so that I can notify you of changes!</font>
 
 |Time|Comment|Name|
 |:--|:--|:--|:--|
 |Week 05|||
-|Do, 29.01. 15:45-16:05 |               | Inggita Arundina, Paul Kujawa |
-|Do, 29.01. 16:05-16:25 |               |Saskia Kretsch|
-|Week 06|||
-|Di, 03.02.  14:00-14:20 | | Stefan Nieke (Skype) |
-|Di, 03.02.  14:20-14:40 | | Till Leinen |
-|Mi, 04.02.  12:45-13:45 | office hours | no more slots here!|
-|Do, 05.02.  12:45-13:05 | | FSW (<-- bin mir nicht sicher was FSW bedeutet aber ich hätt' gern den Slot) Raffael Knoll|
-|Do, 05.02.  13:05-13:25 | | Dominic Böhler (Stuttgart -> Telefon) |
-|Do, 05.02.  13:25-13:45 | | Patrice Schwarz |
+|Do, 05.02.  14:45-15:05 | | FSW |
+|Do, 05.02.  15:05-15:25 | | Dominic Böhler (Stuttgart -> Telefon) |
+|Do, 05.02.  15:25-15:45 | | Patrice Schwarz |
+|Do, 05.02.  15:45-16:05 | | free |
+|Do, 05.02.  16:05-16:25 | | free |
 
-... and more slots to come.
+... and more slots to come on short notice, please watch the repo.
 
 # Notes
 This wiki page is here to ease coordinating appointments with bachelor and master students and others (Independent Courseworks, Presentations). [Back to my Homepage](http://bkleinen.github.io/)
