@@ -12,7 +12,7 @@ so that I can notify you of changes!</font>
 |Do, 05.02.  15:05-15:25 | | Dominic Böhler (Stuttgart -> Telefon) |
 |Do, 05.02.  15:25-15:45 | | Patrice Schwarz |
 |Do, 05.02.  15:45-16:05 | | Sofia Kalaidopoulou |
-|Do, 05.02.  16:05-16:25 | | free |
+
 
 ... and more slots to come on short notice, please watch the repo.
 
