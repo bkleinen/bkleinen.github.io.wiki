@@ -7,14 +7,10 @@ so that I can notify you of changes!</font>
 
 |Time|Comment|Name|
 |:--|:--|:--|:--|
-|Week 05|||
-|Do, 05.02.  14:45-15:05 | | FSW |
-|Do, 05.02.  15:05-15:25 | | Dominic Böhler (Stuttgart -> Telefon) |
-|Do, 05.02.  15:25-15:45 | | Patrice Schwarz |
-|Do, 05.02.  15:45-16:05 | | Sofia Kalaidopoulou |
+|Week 07|||
+|Mi, 11.02.  12:45-13:45 | | Office Hours (shorter thinks like Bafög, etc) |
+|Mi, 11.02.  14:00-17:30 | | Copy this line to create your (max 20 min) slot in this timeframe: 14:00-17:30 - I'll be in all afternoon.|
 
-
-... and more slots to come on short notice, please watch the repo.
 
 # Notes
 This wiki page is here to ease coordinating appointments with bachelor and master students and others (Independent Courseworks, Presentations). [Back to my Homepage](http://bkleinen.github.io/)
