@@ -12,6 +12,7 @@ so that I can notify you of changes!</font>
 |Mi, 11.02.  14:00-17:30 | | Copy this line to create your (max 20 min) slot in this timeframe: 14:00-17:30 - I'll be in all afternoon.|
 |Mi, 11.02.  16:00-16:20 | | FSW |
 |Mi, 11.02.  16:25-16:45 | | Patrice Schwarz |
+|Mi, 11.02.  17:10-17:30 | | Sofia Kalaidopoulou |
 
 
 # Notes
