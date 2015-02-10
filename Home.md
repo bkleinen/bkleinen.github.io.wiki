@@ -10,6 +10,7 @@ so that I can notify you of changes!</font>
 |Week 07|||
 |Mi, 11.02.  12:45-13:45 | | Office Hours (shorter thinks like Bafög, etc) |
 |Mi, 11.02.  14:00-17:30 | | Copy this line to create your (max 20 min) slot in this timeframe: 14:00-17:30 - I'll be in all afternoon.|
+|Mi, 11.02.  16:00-16:20| | FSW |
 
 
 # Notes
