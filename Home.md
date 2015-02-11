@@ -16,10 +16,10 @@ so that I can notify you of changes!</font>
 |Mi, 11.02.  16:45-17:05 | | Stefan Nieke (Skype)|
 |Week 08|||
 |Mo, 16.02.  10:20-10:40 | | free |
-|Mo, 16.02.  10:40-11:00 | | free |
+|Mo, 16.02.  10:40-11:00 | | Raffael Knoll|
 |Mo, 16.02.  11:00-11:20 | | Till Leinen|
 |Mo, 16.02.  11:20-11:40 | | Torsten Rüter|
-|Mo, 16.02.  11:40-12:00 | | free|
+|Mo, 16.02.  11:40-12:00 | | |
 
 # Notes
 This wiki page is here to ease coordinating appointments with bachelor and master students and others (Independent Courseworks, Presentations). [Back to my Homepage](http://bkleinen.github.io/)
