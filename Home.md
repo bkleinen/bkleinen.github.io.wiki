@@ -13,6 +13,7 @@ so that I can notify you of changes!</font>
 |Mi, 11.02.  15:40-16:00 | | Sofia Kalaidopoulou |
 |Mi, 11.02.  16:00-16:20 | | FSW |
 |Mi, 11.02.  16:25-16:45 | | Patrice Schwarz |
+|Mi, 11.02.  16:45-17:05 | | Stefan Nieke (Skype)|
 
 
 # Notes
