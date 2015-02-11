@@ -19,7 +19,8 @@ so that I can notify you of changes!</font>
 |Mo, 16.02.  10:40-11:00 | | Raffael Knoll|
 |Mo, 16.02.  11:00-11:20 | | Till Leinen|
 |Mo, 16.02.  11:20-11:40 | | Torsten Rüter|
-|Mo, 16.02.  11:40-12:00 | | |
+|Mo, 16.02.  11:40-12:00 | | Office Hours |
+
 
 # Notes
 This wiki page is here to ease coordinating appointments with bachelor and master students and others (Independent Courseworks, Presentations). [Back to my Homepage](http://bkleinen.github.io/)
