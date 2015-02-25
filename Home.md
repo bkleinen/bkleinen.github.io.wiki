@@ -9,6 +9,7 @@ so that I can notify you of changes!</font>
 |:--|:--|:--|:--|
 |Fr, 6.3.    17:00-18:00 | Office Hours ||
 |Fr, 6.3.    17:00-17:15 | about IC1 |Gregor Jahn|
+|Fr, 6.3.    18:00-18:30 | Master Thesis |Raffael Knoll|
 
 
 # Notes
