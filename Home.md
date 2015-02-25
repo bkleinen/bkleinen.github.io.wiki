@@ -7,19 +7,7 @@ so that I can notify you of changes!</font>
 
 |Time|Comment|Name|
 |:--|:--|:--|:--|
-|Week 07|||
-|Mi, 11.02.  12:45-13:45 | | Office Hours (shorter thinks like Bafög, etc) |
-|Mi, 11.02.  14:00-17:30 | | Copy this line to create your (max 20 min) slot in this timeframe: 14:00-17:30 - I'll be in all afternoon.|
-|Mi, 11.02.  15:40-16:00 | | Sofia Kalaidopoulou |
-|Mi, 11.02.  16:00-16:20 | | FSW | Dominic Böhler (Telefon)
-|Mi, 11.02.  16:25-16:45 | | Patrice Schwarz |
-|Mi, 11.02.  16:45-17:05 | | Stefan Nieke (Skype)|
-|Week 08|||
-|Mo, 16.02.  10:20-10:40 | | Florian Wokurka |
-|Mo, 16.02.  10:40-11:00 | | Raffael Knoll|
-|Mo, 16.02.  11:00-11:20 | | Till Leinen|
-|Mo, 16.02.  11:20-11:40 | | Torsten Rüter|
-|Mo, 16.02.  11:40-12:00 | | Office Hours |
+|Fr, 6.3.    17:00-18:00 | Office Hours ||
 
 
 # Notes
