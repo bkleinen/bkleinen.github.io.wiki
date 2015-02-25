@@ -8,6 +8,7 @@ so that I can notify you of changes!</font>
 |Time|Comment|Name|
 |:--|:--|:--|:--|
 |Fr, 6.3.    17:00-18:00 | Office Hours ||
+|Fr, 6.3.    17:00-17:15 | about IC1 |Gregor Jahn|
 
 
 # Notes
