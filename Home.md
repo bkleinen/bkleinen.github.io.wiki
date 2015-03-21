@@ -12,7 +12,6 @@ so that I can notify you of changes!</font>
 |Fr, 6.3.    17:15-17:30 | IC (Skype) |Jonas Hartweg|
 |Fr, 6.3.    17:30-17:45 | Master Thesis |Patrick Sturm |
 |Fr, 6.3.    18:00-18:30 | Master Thesis |Raffael Knoll|
-|Fr, 6.3.    18:30-18:45 | IC |Deniz Ugur|
 
 # Notes
 This wiki page is here to ease coordinating appointments with bachelor and master students and others (Independent Courseworks, Presentations). [Back to my Homepage](http://bkleinen.github.io/)
