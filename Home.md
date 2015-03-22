@@ -5,13 +5,15 @@ Just put your name in a free slot. [Please read the Notes](#notes)!
 <font color = "red" style="font-weight:bold">Please Watch this repo
 so that I can notify you of changes!</font>
 
-|Time|Comment|Name|
-|:--|:--|:--|:--|
-|Fr, 6.3.    17:00-18:00 | Office Hours ||
-|Fr, 6.3.    17:00-17:15 | about IC1 |Gregor Jahn|
-|Fr, 6.3.    17:15-17:30 | IC (Skype) |Jonas Hartweg|
-|Fr, 6.3.    17:30-17:45 | Master Thesis |Patrick Sturm |
-|Fr, 6.3.    18:00-18:30 | Master Thesis |Raffael Knoll|
+|Day|Date|Time|Comment|Name|
+|:--|:--|:--|:--|:--|
+|Thu      | 26.3.     | 17:00-17:15 |||
+|Thu      | 26.3.     | 17:15-17:30 |||
+|Thu      | 26.3.     | 17:30-17:45 |||
+|Thu      | 26.3.     | 17:45-18:00 |||
+|Wed      | 1.4.      | 14:30-14:45 |||
+|Wed      | 1.4.      | 14:45-15:00 |||
+|Wed      | 1.4.      | 15:15-16:00 |||
 
 # Notes
 This wiki page is here to ease coordinating appointments with bachelor and master students and others (Independent Courseworks, Presentations). [Back to my Homepage](http://bkleinen.github.io/)
