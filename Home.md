@@ -7,7 +7,7 @@ so that I can notify you of changes!</font>
 
 |Day|Date|Time|Comment|Name|
 |:--|:--|:--|:--|:--|
-|Thu      | 26.3.     | 17:00-17:15 |||
+|Thu      | 26.3.     | 17:00-17:15 |IC|Deniz|
 |Thu      | 26.3.     | 17:15-17:30 |||
 |Thu      | 26.3.     | 17:30-17:45 |||
 |Thu      | 26.3.     | 17:45-18:00 |||
