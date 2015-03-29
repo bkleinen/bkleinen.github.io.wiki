@@ -11,9 +11,9 @@ so that I can notify you of changes!</font>
 |Thu      | 26.3.     | 17:15-17:30 |||
 |Thu      | 26.3.     | 17:30-17:45 |||
 |Thu      | 26.3.     | 17:45-18:00 |||
-|Wed      | 1.4.      | 14:30-14:45 |IC|Stephan Lindauer|
-|Wed      | 1.4.      | 14:45-15:00 |||
-|Wed      | 1.4.      | 15:15-16:00 |||
+|Tue      | 31.3.     | 13:30-13:45 |IC|Stephan Lindauer|
+|Tue      | 31.3.     | 13:45-14:00 |||
+
 
 # Notes
 This wiki page is here to ease coordinating appointments with bachelor and master students and others (Independent Courseworks, Presentations). [Back to my Homepage](http://bkleinen.github.io/)
