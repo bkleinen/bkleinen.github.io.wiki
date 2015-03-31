@@ -12,7 +12,7 @@ so that I can notify you of changes!</font>
 |Thu      | 26.3.     | 17:30-17:45 |||
 |Thu      | 26.3.     | 17:45-18:00 |||
 |Tue      | 31.3.     | 13:30-13:45 |IC|Stephan Lindauer|
-|Tue      | 31.3.     | 13:45-14:00 |||
+|Tue      | 31.3.     | 13:45-14:00 ||Irene Steinberg|
 
 
 # Notes
