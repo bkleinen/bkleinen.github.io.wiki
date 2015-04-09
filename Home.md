@@ -7,7 +7,7 @@ so that I can notify you of changes!</font>
 
 |Day|Date|Time|Comment|Name|
 |:--|:--|:--|:--|:--|
-|Fri      | 17.4.     | 10:30-10:45 |||
+|Fri      | 17.4.     | 10:30-10:45 |IC|René Bannat, Stefan Schwartze|
 |Fri      | 17.4.     | 10:45-11:00 |IC|Christoph Franke|
 |Fri      | 17.4.     | 11:15-11:30 |IC|Manuel Rother|
 |Fri      | 17.4.     | 11:30-11:45 |Bachelor thesis|FB|
