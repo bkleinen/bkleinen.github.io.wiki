@@ -7,7 +7,7 @@ so that I can notify you of changes!</font>
 
 |Day|Date|Time|Comment|Name|
 |:--|:--|:--|:--|:--|
-|Fri      | 17.4.     | 10:30-10:45 |||
+|Fri      | 17.4.     | 10:30-10:45 |Bachelor thesis|FB|
 |Fri      | 17.4.     | 10:45-11:00 |||
 |Fri      | 17.4.     | 11:15-11:30 |||
 |Fri      | 17.4.     | 11:30-11:45 |||
