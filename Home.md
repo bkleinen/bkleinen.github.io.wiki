@@ -7,13 +7,14 @@ so that I can notify you of changes!</font>
 
 |Day|Date|Time|Comment|Name|
 |:--|:--|:--|:--|:--|
-|Thu      | 26.3.     | 17:00-17:15 |IC|Deniz|
-|Thu      | 26.3.     | 17:15-17:30 |||
-|Thu      | 26.3.     | 17:30-17:45 |||
-|Thu      | 26.3.     | 17:45-18:00 |||
-|Tue      | 31.3.     | 13:30-13:45 |IC|Stephan Lindauer|
-|Tue      | 31.3.     | 13:45-14:00 ||Irene Steinberg|
-
+|Fri      | 17.4.     | 10:30-10:45 |||
+|Fri      | 17.4.     | 10:45-11:00 |||
+|Fri      | 17.4.     | 11:15-11:30 |||
+|Fri      | 17.4.     | 11:30-11:45 |||
+|Wed      | 22.4.     | 11:30-11:45 |||
+|Wed      | 22.4.     | 11:45-12:00 |||
+|Wed      | 22.4.     | 12:00-12:15 |||
+|Wed      | 22.4.     | 12:15-12:30 |||
 
 # Notes
 This wiki page is here to ease coordinating appointments with bachelor and master students and others (Independent Courseworks, Presentations). [Back to my Homepage](http://bkleinen.github.io/)
