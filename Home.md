@@ -12,7 +12,7 @@ so that I can notify you of changes!</font>
 |Fri      | 17.4.     | 11:15-11:30 |IC|Manuel Rother|
 |Fri      | 17.4.     | 11:30-11:45 |Bachelor thesis|FB|
 |Wed      | 22.4.     | 11:30-11:45 |Bachelor thesis|Stefan Nieke|
-|Wed      | 22.4.     | 11:45-12:00 |||
+|Wed      | 22.4.     | 11:45-12:00 |IC|Eva-Maria Rolfes|
 |Wed      | 22.4.     | 12:00-12:15 |||
 |Wed      | 22.4.     | 12:15-12:30 |||
 
