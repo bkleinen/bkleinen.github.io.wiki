@@ -15,7 +15,7 @@ so that I can notify you of changes!</font>
 |Wed      | 22.4.     | 11:30-11:45 |Bachelor thesis|Stefan Nieke|
 |Wed      | 22.4.     | 11:45-12:00 |IC|Eva-Maria Rolfes|
 |Wed      | 22.4.     | 12:00-12:15 |IC|Felix Griewald|
-|Wed      | 22.4.     | 12:15-12:30 |||
+|Wed      | 22.4.     | 12:15-12:30 |IC|Silvio Gruschinske|
 
 # Notes
 This wiki page is here to ease coordinating appointments with bachelor and master students and others (Independent Courseworks, Presentations). [Back to my Homepage](http://bkleinen.github.io/)
