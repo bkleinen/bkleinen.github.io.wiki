@@ -16,7 +16,7 @@ so that I can notify you of changes!</font>
 |Wed      | 22.4.     | 11:45-12:00 |IC|Eva-Maria Rolfes|
 |Wed      | 22.4.     | 12:00-12:15 |IC|Felix Griewald|
 |Wed      | 22.4.     | 12:15-12:30 |IC|Silvio Gruschinske|
-|Wed      | 22.4.     | 12:30-13:30 |office hours 3-4 people can stop by without a definite time (come early...)|Ludwig Dohrmann, FB / Laura Eckardt (IC)
+|Wed      | 22.4.     | 12:30-13:30 |office hours 3-4 people can stop by without a definite time (come early...)|Ludwig Dohrmann, FB, Laura Eckardt (IC)
 
 # Notes
 This wiki page is here to ease coordinating appointments with bachelor and master students and others (Independent Courseworks, Presentations). [Back to my Homepage](http://bkleinen.github.io/)
