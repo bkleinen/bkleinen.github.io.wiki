@@ -8,7 +8,7 @@ so that I can notify you of changes!</font>
 |Day|Date   |Time|Comment|Name|
 |:--|:--|:--|:--|:--|
 |Thu| 30.4. |14:00-14:15|BA|Paul Kujawa|
-|Thu| 30.4. |14:15-14:30| | |
+|Thu| 30.4. |14:15-14:30|IC1+2 (max. 5 Minuten)| Stephan Lindauer |
 |Thu| 30.4. |14:30-14:45|BA| FB|
 |Thu| 30.4. |15:00-15:30| | Frank Wille|
 |Mon| 4.5.  |12:15-12:30| | |
