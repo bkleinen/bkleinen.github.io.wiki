@@ -12,7 +12,7 @@ so that I can notify you of changes!</font>
 |Thu| 30.4. |14:30-14:45|BA| FB|
 |Thu| 30.4. |15:00-15:30| | Frank Wille|
 |Mon| 4.5.  |12:15-12:30|MA|Duc|
-|Mon| 4.5.  |12:30-12:45| | |
+|Mon| 4.5.  |12:30-12:45|BA| FB|
 
 
 # Notes
