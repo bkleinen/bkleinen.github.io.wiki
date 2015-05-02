@@ -7,13 +7,11 @@ so that I can notify you of changes!</font>
 
 |Day|Date   |Time|Comment|Name|
 |:--|:--|:--|:--|:--|
-|Thu| 30.4. |14:00-14:15|BA|Paul Kujawa|
-|Thu| 30.4. |14:15-14:30|IC1+2 (max. 5 Minuten)| Stephan Lindauer |
-|Thu| 30.4. |14:30-14:45|BA| FB|
-|Thu| 30.4. |15:00-15:30| | Frank Wille|
-|Mon| 4.5.  |12:15-12:30|MA|Duc|
+|Mon| 4.5.  |12:15-12:30|MA| Duc|
 |Mon| 4.5.  |12:30-12:45|BA| FB|
-
+|Wed| 13.5.  |14:00-15:00|Office Hours: 3 Names ||
+|Wed| 13.5.  |15:00-15:15|| |
+|Wed| 13.5.  |15:15-15:30|| |
 
 # Notes
 This wiki page is here to ease coordinating appointments with bachelor and master students and others (Independent Courseworks, Presentations). [Back to my Homepage](http://bkleinen.github.io/)
