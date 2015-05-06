@@ -9,9 +9,10 @@ so that I can notify you of changes!</font>
 |:--|:--|:--|:--|:--|
 |Mon| 4.5.  |12:15-12:30|MA| Duc|
 |Mon| 4.5.  |12:30-12:45|BA| FB|
-|Wed| 13.5.  |14:00-15:00|Office Hours: 3 Names ||
+|Wed| 13.5.  |14:15-14:30|(whithin Office Hours) ||
+|Wed| 13.5.  |14:30-14:45|(whithin Office Hours) ||
 |Wed| 13.5.  |15:00-15:15|BA| Herzog |
-|Wed| 13.5.  |15:15-15:30|| |
+
 
 # Notes
 This wiki page is here to ease coordinating appointments with bachelor and master students and others (Independent Courseworks, Presentations). [Back to my Homepage](http://bkleinen.github.io/)
