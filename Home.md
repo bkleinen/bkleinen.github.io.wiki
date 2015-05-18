@@ -7,7 +7,7 @@ so that I can notify you of changes!</font>
 
 |Day|Date   |Time|Comment|Name|
 |:--|:--|:--|:--|:--|
-|Wed| 20.5.   |12:45-13:00|| |
+|Wed| 20.5.   |12:45-13:00|BA|FB|
 |Mon| 20.5.   |13:00-13:15|| |
 |Mon| 20.5.   |13:15-13:30|| |
 |Wed| 27.5.   |12:45-13:00|| |
