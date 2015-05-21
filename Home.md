@@ -12,7 +12,7 @@ so that I can notify you of changes!</font>
 |Wed| 20.5.   |13:15-13:30|BA|Sofia|
 |Wed| 27.5.   |12:45-13:00|| |
 |Mon| 27.5.   |13:00-13:15|BA|Rouven|
-|Mon| 27.5.   |13:15-13:30|BA|Rouven ( Will propably take two time spots :/ )|
+|Mon| 27.5.   |13:15-13:30|BA|Rouven ( Will propably take two time slots :/ )|
 
 
 # Notes
