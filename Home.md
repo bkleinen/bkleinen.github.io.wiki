@@ -7,13 +7,15 @@ so that I can notify you of changes!</font>
 
 |Day|Date   |Time|Comment|Name|
 |:--|:--|:--|:--|:--|
-|Wed| 20.5.   |12:45-13:00|BA|FB|
-|Mon| 20.5.   |13:00-13:15|| |
-|Wed| 20.5.   |13:15-13:30|BA|Sofia|
 |Wed| 27.5.   |12:45-13:00|| |
-|Mon| 27.5.   |13:00-13:15|BA|Rouven|
-|Mon| 27.5.   |13:15-13:30|BA|Rouven ( Will propably take two time slots :/ )|
-
+|Wed| 27.5.   |13:00-13:15|BA|Rouven|
+|Wed| 27.5.   |13:15-13:30|BA|Rouven ( Will propably take two time slots :/ )|
+|Wed| 27.5.   |13:30-13:45|||
+|Wed| 3.6.  |12:45-13:00|||
+|Wed| 3.6.  |13:00-13:15|||
+|Wed| 3.6.  |13:15-13:30|||
+|Wed| 3.6.  |13:30-13:45|||
+|Wed| 10.6.  |NO OFFICE HOURS & TIME SLOTS|||
 
 # Notes
 This wiki page is here to ease coordinating appointments with bachelor and master students and others (Independent Courseworks, Presentations). [Back to my Homepage](http://bkleinen.github.io/)
