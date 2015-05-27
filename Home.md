@@ -11,7 +11,7 @@ so that I can notify you of changes!</font>
 |Wed| 27.5.   |13:00-13:15|BA|Rouven|
 |Wed| 27.5.   |13:15-13:30|BA|Rouven ( Will propably take two time slots :/ )|
 |Wed| 27.5.   |13:30-13:45|||
-|Wed| 3.6.  |12:45-13:00|||
+|Wed| 3.6.  |12:45-13:00|BA|Shofa Tazkia|
 |Wed| 3.6.  |13:00-13:15|||
 |Wed| 3.6.  |13:15-13:30|||
 |Wed| 3.6.  |13:30-13:45|||
