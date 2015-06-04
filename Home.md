@@ -5,17 +5,20 @@ Just put your name in a free slot. [Please read the Notes](#notes)!
 <font color = "red" style="font-weight:bold">Please Watch this repo
 so that I can notify you of changes!</font>
 
-|Day|Date   |Time|Comment|Name|
-|:--|:--|:--|:--|:--|
-|Wed| 27.5.   |12:45-13:00|MA|Felix Griewald |
-|Wed| 27.5.   |13:00-13:15|BA|Rouven|
-|Wed| 27.5.   |13:15-13:30|BA|Rouven ( Will propably take two time slots :/ )|
-|Wed| 27.5.   |13:30-13:45|||
-|Wed| 3.6.  |12:45-13:00|BA|Shofa Tazkia|
-|Wed| 3.6.  |13:00-13:15|BA|EK|
-|Wed| 3.6.  |13:15-13:30|||
-|Wed| 3.6.  |13:30-13:45|||
-|Wed| 10.6.  |NO OFFICE HOURS & TIME SLOTS|||
+Am 17.6. ist [Informatiktag](http://informatiktag.htw-berlin.de/)  
+daher findet die Sprechstunde später und in der Strandbar oder bei schlechtem Wetter in der Cafeteria statt.
+
+| Day | Date  | Time                         | Comment    | Name |
+|:----|:------|:-----------------------------|:-----------|:-----|
+| Wed | 10.6. | NO OFFICE HOURS & TIME SLOTS |            |      |
+| Wed | 17.6. | 14:30-14:45                  | Strandbar! |      |
+| Wed | 17.6. | 14:45-15:00                  | Strandbar! |      |
+| Wed | 17.6. | 15:00-15:15                  | Strandbar! |      |
+| Wed | 17.6. | 15:15-15:30                  | Strandbar! |      |
+| Wed | 24.6. | 12:45-13:00                  |            |      |
+| Wed | 24.6. | 13:00-13:15                  |            |      |
+| Wed | 24.6. | 13:15-13:30                  |            |      |
+
 
 # Notes
 This wiki page is here to ease coordinating appointments with bachelor and master students and others (Independent Courseworks, Presentations). [Back to my Homepage](http://bkleinen.github.io/)
@@ -33,7 +36,7 @@ I've also added my regular office hours here, as the end of semester is approach
 <!--
  currently, they are rather
 empty so 1-2 people could come for longer consultations during that
-time, but if there's someone already in my office, you might have to 
+time, but if there's someone already in my office, you might have to
 wait a bit.
 -->
 
