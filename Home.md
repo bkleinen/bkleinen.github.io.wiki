@@ -11,10 +11,10 @@ daher findet die Sprechstunde später und in der Strandbar oder bei schlechtem W
 | Day | Date  | Time                         | Comment    | Name |
 |:----|:------|:-----------------------------|:-----------|:-----|
 | Wed | 10.6. | NO OFFICE HOURS & TIME SLOTS |            |      |
-| Wed | 17.6. | 14:30-14:45                  | Strandbar! |      |
-| Wed | 17.6. | 14:45-15:00                  | Strandbar! |      |
-| Wed | 17.6. | 15:00-15:15                  | Strandbar! |      |
-| Wed | 17.6. | 15:15-15:30                  | Strandbar! |      |
+| Wed | 17.6. | NO OFFICE HOURS & TIME SLOTS |            |      |
+| Fri | 12.6. | 11:30-11:45                  |            |      |
+| Fri | 12.6. | 11:45-12:00                  |            |      |
+| Fri | 12.6. | 12:00-12:15                  |            |      |
 | Wed | 24.6. | 12:45-13:00                  |            |      |
 | Wed | 24.6. | 13:00-13:15                  |            |      |
 | Wed | 24.6. | 13:15-13:30                  |            |      |
