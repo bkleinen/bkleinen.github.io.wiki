@@ -17,7 +17,7 @@ daher findet die Sprechstunde später und in der Strandbar oder bei schlechtem W
 | Fri | 12.6. | 12:00-12:15                  |    Thesis  |Hendra|
 | Wed | 24.6. | 12:45-13:00                  |      IC1   |   Houssein   |
 | Wed | 24.6. | 13:00-13:15                  |  Thesis    | FB   |
-| Wed | 24.6. | 13:15-13:30                  |      |      |
+| Wed | 24.6. | 13:15-13:30                  | Thesis (prototyp)| Kujawa |
 
 
 # Notes
