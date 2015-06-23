@@ -15,12 +15,12 @@ daher findet die Sprechstunde später und in der Strandbar oder bei schlechtem W
 | Fri | 12.6. | 11:30-11:45                  | Thesis-Skype      | Dorette  |
 | Fri | 12.6. | 11:45-12:00                  |                   |          |
 | Fri | 12.6. | 12:00-12:15                  | Thesis            | Hendra   |
-| Wed | 24.6. | 12:45-13:00                  | IC1               | Houssein |
+| Wed | 24.6. | 12:45-13:00                  |                |  |
 | Wed | 24.6. | 13:00-13:15                  | Thesis            | FB       |
 | Wed | 24.6. | 13:15-13:30                  | Thesis (prototyp) | Kujawa   |
 | Wed | 24.6. | 13:30-13:45                  | Thesis            | R        |
 | Wed | 24.6. | 13:45-14:00                  | Thesis            | Löwen    |
-| Wed | 24.6. | 14:00-14:15                  |                   |          |
+| Wed | 24.6. | 14:00-14:15                  |       IC1 Stand            |   Houssein       |
 | Wed | 24.6. | 14:15-14:30                  | Thesis            | FSW      |
 
 # 1. Juli: es kann sein, dass ich die Sprechstunde
