@@ -21,7 +21,7 @@ daher findet die Sprechstunde später und in der Strandbar oder bei schlechtem W
 | Wed | 24.6. | 13:30-13:45                  | Thesis            | R        |
 | Wed | 24.6. | 13:45-14:00                  | Thesis            | Löwen    |
 | Wed | 24.6. | 14:00-14:15                  |                   |          |
-| Wed | 24.6. | 14:15-14:30                  |                   |          |
+| Wed | 24.6. | 14:15-14:30                  | Thesis            | FSW      |
 
 # 1. Juli: es kann sein, dass ich die Sprechstunde
 wegen einer Veranstaltung verschieben muss, dann ändere ich hier die Zeiten am
