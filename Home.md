@@ -22,9 +22,17 @@ daher findet die Sprechstunde später und in der Strandbar oder bei schlechtem W
 | Wed | 24.6. | 13:45-14:00                  | Thesis            | Löwen    |
 | Wed | 24.6. | 14:00-14:15                  |                   |          |
 | Wed | 24.6. | 14:15-14:30                  |                   |          |
-| Wed | 1.7.  | 12:45-13:00                  |                   |          |
-| Wed | 1.7.  | 13:00-13:15                  |                   |          |
-| Wed | 1.7.  | 13:15-13:30                  |                   |          |
+
+# 1. Juli: es kann sein, dass ich die Sprechstunde
+wegen einer Veranstaltung verschieben muss, dann ändere ich hier die Zeiten am
+kommenden Wochenende (28.6.) - bitte dann selbst nochmal reingucken und ggfs.
+ändern.
+
+| Day | Date | Time        | Comment | Name |
+|:----|:-----|:------------|:--------|:-----|
+| Wed | 1.7. | 12:45-13:00 |         |      |
+| Wed | 1.7. | 13:00-13:15 |         |      |
+| Wed | 1.7. | 13:15-13:30 |         |      |
 
 # Notes
 This wiki page is here to ease coordinating appointments with bachelor and master students and others (Independent Courseworks, Presentations). [Back to my Homepage](http://bkleinen.github.io/)
