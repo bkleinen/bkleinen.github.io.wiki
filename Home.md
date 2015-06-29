@@ -30,7 +30,7 @@ kommenden Wochenende (28.6.) - bitte dann selbst nochmal reingucken und ggfs.
 
 | Day | Date | Time        | Comment | Name |
 |:----|:-----|:------------|:--------|:-----|
-| Wed | 1.7. | 12:45-13:00 |         |      |
+| Wed | 1.7. | 12:45-13:00 | BA      | Michael S.|
 | Wed | 1.7. | 13:00-13:15 |         |      |
 | Wed | 1.7. | 13:15-13:30 |         |      |
 
