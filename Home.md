@@ -32,7 +32,7 @@ kommenden Wochenende (28.6.) - bitte dann selbst nochmal reingucken und ggfs.
 |:----|:-----|:------------|:--------|:-----|
 | Wed | 1.7. | 12:45-13:00 | BA      | Michael S.|
 | Wed | 1.7. | 13:00-13:15 | Thesis  | Marco S.  |
-| Wed | 1.7. | 13:15-13:30 |         |      |
+| Wed | 1.7. | 13:15-13:30 | IC      | FSW     |
 
 # Notes
 This wiki page is here to ease coordinating appointments with bachelor and master students and others (Independent Courseworks, Presentations). [Back to my Homepage](http://bkleinen.github.io/)
