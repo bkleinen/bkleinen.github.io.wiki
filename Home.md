@@ -5,17 +5,17 @@ Just put your name in a free slot. [Please read the Notes](#notes)!
 <font color = "red" style="font-weight:bold">Please Watch this repo
 so that I can notify you of changes!</font>
 
-| Day | Date  | Time        | Comment | Name       |
-|:----|:------|:------------|:--------|:-----------|
-| Wed | 1.7.  | 12:45-13:00 | BA      | Michael S. |
-| Wed | 1.7.  | 13:00-13:15 | Thesis  | Marco S.   |
-| Wed | 1.7.  | 13:15-13:30 | IC      | FSW        |
-| Wed | 8.7.  | 12:45-13:00 |         |            |
-| Wed | 8.7.  | 13:00-13:15 |         |            |
-| Wed | 8.7.  | 13:15-13:30 |         |            |
-| Wed | 15.7. | 12:45-13:00 |         |            |
-| Wed | 15.7. | 13:00-13:15 |         |            |
-| Wed | 15.7. | 13:15-13:30 |         |            |
+| Day | Date                                | Time        | Comment | Name       |
+|:----|:------------------------------------|:------------|:--------|:-----------|
+| Wed | 1.7.  - fällt wegen Krankheit aus!! | 12:45-13:00 | BA      | Michael S. |
+| Wed | 1.7.  - fällt wegen Krankheit aus!! | 13:00-13:15 | Thesis  | Marco S.   |
+| Wed | 1.7.  - fällt wegen Krankheit aus!! | 13:15-13:30 | IC      | FSW        |
+| Wed | 8.7.                                | 12:45-13:00 |         |            |
+| Wed | 8.7.                                | 13:00-13:15 |         |            |
+| Wed | 8.7.                                | 13:15-13:30 |         |            |
+| Wed | 15.7.                               | 12:45-13:00 |         |            |
+| Wed | 15.7.                               | 13:00-13:15 |         |            |
+| Wed | 15.7.                               | 13:15-13:30 |         |            |
 
 # Notes
 This wiki page is here to ease coordinating appointments with bachelor and master students and others (Independent Courseworks, Presentations). [Back to my Homepage](http://bkleinen.github.io/)
