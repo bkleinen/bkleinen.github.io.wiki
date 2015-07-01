@@ -10,7 +10,7 @@ so that I can notify you of changes!</font>
 | Wed | 1.7.  - fällt wegen Krankheit aus!! | 12:45-13:00 | BA      | Michael S. |
 | Wed | 1.7.  - fällt wegen Krankheit aus!! | 13:00-13:15 | Thesis  | Marco S.   |
 | Wed | 1.7.  - fällt wegen Krankheit aus!! | 13:15-13:30 | IC      | FSW        |
-| Wed | 8.7.                                | 12:45-13:00 |         |            |
+| Wed | 8.7.                                | 12:45-13:00 |Thesis   | Marco S.   |
 | Wed | 8.7.                                | 13:00-13:15 |Thesis(skype)|   Dorette  |
 | Wed | 8.7.                                | 13:15-13:30 |Thesis   | Michael H. |
 | Wed | 15.7.                               | 12:45-13:00 |         |            |
