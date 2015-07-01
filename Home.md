@@ -13,7 +13,7 @@ so that I can notify you of changes!</font>
 | Wed | 8.7.                                | 12:45-13:00 |Thesis   | Marco S.   |
 | Wed | 8.7.                                | 13:00-13:15 |Thesis(skype)|   Dorette  |
 | Wed | 8.7.                                | 13:15-13:30 |Thesis   | Michael H. |
-| Wed | 15.7.                               | 12:45-13:00 |         |            |
+| Wed | 15.7.                               | 12:45-13:00 | MA      | Felix G.   |
 | Wed | 15.7.                               | 13:00-13:15 |         |            |
 | Wed | 15.7.                               | 13:15-13:30 |         |            |
 
