@@ -16,7 +16,7 @@ so that I can notify you of changes!</font>
 | Wed | 8.7.                                | 13:30-13:45 |               | T.K.         |
 | Wed | 8.7.                                | 13:45-14:00 |               |              |
 | Wed | 8.7.                                | 14:15-14:30 |               |              |
-| Wed | 15.7.                               | 12:45-13:00 |               |              |
+| Wed | 15.7.                               | 12:45-13:00 | Thesis(skype) | Torsten(trueter666)      |
 | Wed | 15.7.                               | 12:45-13:00 | MA            | Felix G.     |
 | Wed | 15.7.                               | 13:00-13:15 | MA, IC        | Christian N. |
 | Wed | 15.7.                               | 13:15-13:30 | Thesis        | R            |
