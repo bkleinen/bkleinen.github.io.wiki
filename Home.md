@@ -5,21 +5,20 @@ Just put your name in a free slot. [Please read the Notes](#notes)!
 <font color = "red" style="font-weight:bold">Please Watch this repo
 so that I can notify you of changes!</font>
 
-| Day | Date                                | Time        | Comment       | Name         |
-|:----|:------------------------------------|:------------|:--------------|:-------------|
-| Wed | 1.7.  - fällt wegen Krankheit aus!! | 12:45-13:00 | BA            | Michael S.   |
-| Wed | 1.7.  - fällt wegen Krankheit aus!! | 13:00-13:15 | Thesis        | Marco S.     |
-| Wed | 1.7.  - fällt wegen Krankheit aus!! | 13:15-13:30 | IC            | FSW          |
-| Wed | 8.7.                                | 12:45-13:00 | Thesis        | Marco S.     |
-| Wed | 8.7.                                | 13:00-13:15 | Thesis(skype) | Dorette      |
-| Wed | 8.7.                                | 13:15-13:30 | Thesis        | Michael H.   |
-| Wed | 8.7.                                | 13:30-13:45 |               | T.K.         |
-| Wed | 8.7.                                | 13:45-14:00 | Thesis .      | Michael S.   |
-| Wed | 8.7.                                | 14:15-14:30 | Thesis        | Moreno.G     |
-| Wed | 15.7.                               | 12:45-13:00 | Thesis(skype) | Torsten(trueter666)      |
-| Wed | 15.7.                               | 12:45-13:00 | MA            | Felix G.     |
-| Wed | 15.7.                               | 13:00-13:15 | MA, IC        | Christian N. |
-| Wed | 15.7.                               | 13:15-13:30 | Thesis        | R            |
+| Day | Date   | Time        | Comment       | Name                |
+|:----|:-------|:------------|:--------------|:--------------------|
+| Wed | 8.7.   | 12:45-13:00 | Thesis        | Marco S.            |
+| Wed | 8.7.   | 13:00-13:15 | Thesis(skype) | Dorette             |
+| Wed | 8.7.   | 13:15-13:30 | Thesis        | Michael H.          |
+| Wed | 8.7.   | 13:30-13:45 |               | T.K.                |
+| Wed | 8.7.   | 13:45-14:00 | Thesis .      | Michael S.          |
+| Wed | 8.7.   | 14:15-14:30 | Thesis        | Moreno.G            |
+| Wed | 8.7.   | 14:30-14:45 |               | D.M                 |
+| --- | ------ | ---         | ---           | ---                 |
+| Wed | 15.7.  | 12:45-13:00 | Thesis(skype) | Torsten(trueter666) |
+| Wed | 15.7.  | 12:45-13:00 | MA            | Felix G.            |
+| Wed | 15.7.  | 13:00-13:15 | MA, IC        | Christian N.        |
+| Wed | 15.7.  | 13:15-13:30 | Thesis        | R                   |
 
 # Notes
 This wiki page is here to ease coordinating appointments with bachelor and master students and others (Independent Courseworks, Presentations). [Back to my Homepage](http://bkleinen.github.io/)
