@@ -13,7 +13,7 @@ so that I can notify you of changes!</font>
 | Wed | 8.7.   | 13:30-13:45 |               | T.K.                |
 | Wed | 8.7.   | 13:45-14:00 | Thesis .      | Michael S.          |
 | Wed | 8.7.   | 14:15-14:30 | Thesis        | Moreno.G            |
-| Wed | 8.7.   | 14:30-14:45 |               |                     |
+| Wed | 8.7.   | 14:30-14:45 | IC            | Silvio G.           |
 | Wed | 8.7.   | 14:45-15:00 |               |                     |
 | --- | ------ | ---         | ---           | ---                 |
 | Wed | 15.7.  | 12:45-13:00 | Thesis(skype) | Torsten(trueter666) |
