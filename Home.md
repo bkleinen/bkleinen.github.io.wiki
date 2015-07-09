@@ -10,7 +10,7 @@ so that I can notify you of changes!</font>
 | Fri | 10.7.  | 11:00-11:15 | SKYPE!   Thesis(skype) | Torsten(trueter666) |
 | Fri | 10.7.  | 11:15-11:30 | SKYPE!  (drblinken)    |                     |
 | Fri | 10.7.  | 11:30-11:45 | SKYPE!                 |                     |
-| Fri | 10.7.  | 11:45-12:00 | SKYPE!                 |                     |
+| Fri | 10.7.  | 11:45-12:00 | SKYPE! (wendy_susy77)  |Wendy                |
 | --- | ------ | ---         | ---                    | ---                 |
 | Wed | 15.7.  | 12:45-13:00 | MA                     | Felix G.            |
 | Wed | 15.7.  | 13:00-13:15 | MA, IC                 | Christian N.        |
