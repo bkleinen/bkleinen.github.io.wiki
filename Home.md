@@ -16,6 +16,8 @@ so that I can notify you of changes!</font>
 | Wed | 15.7.  | 13:00-13:15 | MA, IC                 | Christian N.        |
 | Wed | 15.7.  | 13:15-13:30 | Thesis                 | R                   |
 | Wed | 15.7.  | 13:30-13:45 | MA, IC                 | Deniz U.            |
+| --- | ------ | ---         | ---                    | ---                 |
+| Wed | 22.7.  | 12:30-12:45 | BA                     | Moreno G.           |
 
 # Notes
 This wiki page is here to ease coordinating appointments with bachelor and master students and others (Independent Courseworks, Presentations). [Back to my Homepage](http://bkleinen.github.io/)
