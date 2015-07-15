@@ -19,7 +19,7 @@ bitte selbst keine neuen Slots eintragen, die stehen dann nicht
 | Wed | 22.7.  | 12:45-13:00 |         | Moreno G |
 | Wed | 22.7.  | 13:00-13:15 |IC       |Anne K.   |
 | Wed | 22.7.  | 13:15-13:30 |IC1      |Manuel Rother|
-| Wed | 22.7.  | 13:30-13:45 |         |          |
+| Wed | 22.7.  | 13:30-13:45 |IC       |Christoph Franke|
 | Wed | 22.7.  | 13:45-14:00 |         |          |
 
 # Notes
