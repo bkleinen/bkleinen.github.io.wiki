@@ -11,7 +11,7 @@ bitte selbst keine neuen Slots eintragen, die stehen dann nicht
 | Day | Date   | Time        | Comment | Name     |
 |:----|:-------|:------------|:--------|:---------|
 | --- | ------ | ---         | ---     | ---      |
-| Fri | 17.7.  | 11:00-11:15 |         |          |
+| Fri | 17.7.  | 11:00-11:15 |Masterth.|Deniz     |
 | Fri | 17.7.  | 11:15-11:30 |         |          |
 | Fri | 17.7.  | 11:30-11:45 |         |          |
 | Fri | 17.7.  | 11:45-12:00 |         |          |
