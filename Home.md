@@ -5,20 +5,22 @@ Just put your name in a free slot. [Please read the Notes](#notes)!
 <font color = "red" style="font-weight:bold">Please Watch this repo
 so that I can notify you of changes!</font>
 
-| Day | Date   | Time        | Comment                | Name                |
-|:----|:-------|:------------|:-----------------------|:--------------------|
-| Fri | 10.7.  | 11:00-11:15 | SKYPE!   Thesis | Torsten (trueter666) |
-| Fri | 10.7.  | 11:15-11:30 | SKYPE!  (drblinken)    |                     |
-| Fri | 10.7.  | 11:30-11:45 | SKYPE!                 | Kay S. (kay1st)     |
-| Fri | 10.7.  | 11:45-12:00 | SKYPE! (wendy_susy77)  |Wendy                |
-| --- | ------ | ---         | ---                    | ---                 |
-| Wed | 15.7.  | 12:30-12:45 | IC                     | L. E.               |
-| Wed | 15.7.  | 12:45-13:00 | MA                     | Felix G.            |
-| Wed | 15.7.  | 13:00-13:15 | MA, IC                 | Christian N.        |
-| Wed | 15.7.  | 13:15-13:30 | Thesis                 | R                   |
-| Wed | 15.7.  | 13:30-13:45 | MA, IC                 | Deniz U.            |
-| --- | ------ | ---         | ---                    | ---                 |
-| Wed | 22.7.  | 12:30-12:45 | BA                     | Moreno G.           |
+Liebe Studis, auch wenn ich prinzipiell Eigeninitiative begrüße,
+bitte selbst keine neuen Slots eintragen, die stehen dann nicht
+
+| Day | Date   | Time        | Comment | Name     |
+|:----|:-------|:------------|:--------|:---------|
+| --- | ------ | ---         | ---     | ---      |
+| Fri | 17.7.  | 11:00-11:15 |         |          |
+| Fri | 17.7.  | 11:15-11:30 |         |          |
+| Fri | 17.7.  | 11:30-11:45 |         |          |
+| Fri | 17.7.  | 11:45-12:00 |         |          |
+| --- | ------ | ---         | ---     | ---      |
+| Wed | 22.7.  | 12:45-13:00 |         | Moreno G |
+| Wed | 22.7.  | 13:00-13:15 |         |          |
+| Wed | 22.7.  | 13:15-13:30 |         |          |
+| Wed | 22.7.  | 13:30-13:45 |         |          |
+| Wed | 22.7.  | 13:45-14:00 |         |          |
 
 # Notes
 This wiki page is here to ease coordinating appointments with bachelor and master students and others (Independent Courseworks, Presentations). [Back to my Homepage](http://bkleinen.github.io/)
