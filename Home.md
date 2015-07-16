@@ -13,7 +13,7 @@ bitte selbst keine neuen Slots eintragen, die stehen dann nicht
 | --- | ------ | ---         | ---     | ---      |
 | Fri | 17.7.  | 11:00-11:15 |Masterth.|Deniz U.  |
 | Fri | 17.7.  | 11:15-11:30 |         |          |
-| Fri | 17.7.  | 11:30-11:45 |         |          |
+| Fri | 17.7.  | 11:30-11:45 |MA       |Christian N.|
 | Fri | 17.7.  | 11:45-12:00 |IC       |Christina G.      |
 | --- | ------ | ---         | ---     | ---      |
 | Wed | 22.7.  | 12:45-13:00 |         | Moreno G |
