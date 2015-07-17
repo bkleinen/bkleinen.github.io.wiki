@@ -6,7 +6,7 @@ Just put your name in a free slot. [Please read the Notes](#notes)!
 so that I can notify you of changes!</font>
 
 Liebe Studis, auch wenn ich prinzipiell Eigeninitiative begrüße,
-bitte selbst keine neuen Slots eintragen, die stehen dann nicht
+bitte selbst keine neuen Slots eintragen, die stehen dann nicht in meinem Kalender.
 
 | Day | Date   | Time        | Comment   | Name             |
 |:----|:-------|:------------|:----------|:-----------------|
