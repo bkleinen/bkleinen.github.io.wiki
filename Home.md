@@ -22,7 +22,7 @@ bitte selbst keine neuen Slots eintragen, die stehen dann nicht in meinem Kalend
 | Wed | 22.7.  | 13:00-13:15 | IC        | Anne K.          |
 | Wed | 22.7.  | 13:15-13:30 | IC1       | Manuel Rother    |
 | Wed | 22.7.  | 13:30-13:45 | IC        | Christoph Franke |
-| Wed | 22.7.  | 13:45-14:00 |           |                  |
+| Wed | 22.7.  | 13:45-14:00 | MA        | Eddy und Michael |
 | Wed | 22.7.  | 14:00-14:15 |           |                  |
 | Wed | 22.7.  | 14:14-14:30 |           |                  |
 
