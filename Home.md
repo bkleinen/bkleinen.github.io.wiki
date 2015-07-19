@@ -18,7 +18,7 @@ bitte selbst keine neuen Slots eintragen, die stehen dann nicht in meinem Kalend
 | Fri | 17.7.  | 12:00-12:15 | BA        | Maximilian Beyer |
 | Fri | 17.7.  | 12:15-12:30 |           |                  |
 | --- | ------ | ---         | ---       | ---              |
-| Wed | 22.7.  | 12:45-13:00 |           | Moreno G         |
+| Wed | 22.7.  | 12:45-13:00 | BA        | Moreno G.         |
 | Wed | 22.7.  | 13:00-13:15 | IC        | Anne K.          |
 | Wed | 22.7.  | 13:15-13:30 | IC1       | Manuel Rother    |
 | Wed | 22.7.  | 13:30-13:45 | IC        | Christoph Franke |
