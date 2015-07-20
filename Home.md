@@ -7,24 +7,25 @@ so that I can notify you of changes!</font>
 
 Liebe Studis, auch wenn ich prinzipiell Eigeninitiative begrüße,
 bitte selbst keine neuen Slots eintragen, die stehen dann nicht in meinem Kalender.
+Wenn hier zuwenig Termine stehen, bitte eine kurze mail, dann versuche ich
+neue einzurichten, notfalls über Skype.
 
-| Day | Date   | Time        | Comment   | Name             |
-|:----|:-------|:------------|:----------|:-----------------|
-| --- | ------ | ---         | ---       | ---              |
-| Fri | 17.7.  | 11:00-11:15 | Masterth. | Deniz U.         |
-| Fri | 17.7.  | 11:15-11:30 | BA        | Sofia K.         |
-| Fri | 17.7.  | 11:30-11:45 | MA        | Christian N.     |
-| Fri | 17.7.  | 11:45-12:00 | IC        | Christina G.     |
-| Fri | 17.7.  | 12:00-12:15 | BA        | Maximilian Beyer |
-| Fri | 17.7.  | 12:15-12:30 |           |                  |
-| --- | ------ | ---         | ---       | ---              |
-| Wed | 22.7.  | 12:45-13:00 | BA        | Moreno G.         |
-| Wed | 22.7.  | 13:00-13:15 | IC        | Anne K.          |
-| Wed | 22.7.  | 13:15-13:30 | IC1       | Manuel Rother    |
-| Wed | 22.7.  | 13:30-13:45 | IC        | Christoph Franke |
-| Wed | 22.7.  | 13:45-14:00 | MA        | Eddy und Michael |
-| Wed | 22.7.  | 14:00-14:15 |           |                  |
-| Wed | 22.7.  | 14:14-14:30 |           |                  |
+| Day | Date   | Time        | Comment | Name             |
+|:----|:-------|:------------|:--------|:-----------------|
+| --- | ------ | ---         | ---     | ---              |
+| Wed | 22.7.  | 12:45-13:00 | BA      | Moreno G.        |
+| Wed | 22.7.  | 13:00-13:15 | IC      | Anne K.          |
+| Wed | 22.7.  | 13:15-13:30 | IC1     | Manuel Rother    |
+| Wed | 22.7.  | 13:30-13:45 | IC      | Christoph Franke |
+| Wed | 22.7.  | 13:45-14:00 | MA      | Eddy und Michael |
+| Wed | 22.7.  | 14:00-14:15 |         |                  |
+| Wed | 22.7.  | 14:14-14:30 |         |                  |
+| --- | ------ | ---         | ---     | ---              |
+| Wed | 29.7.  | 12:45-13:00 |         |                  |
+| Wed | 29.7.  | 13:00-13:15 |         |                  |
+| Wed | 29.7.  | 13:15-13:30 |         |                  |
+| Wed | 29.7.  | 13:30-13:45 |         |                  |
+
 
 # Notes
 This wiki page is here to ease coordinating appointments with bachelor and master students and others (Independent Courseworks, Presentations). [Back to my Homepage](http://bkleinen.github.io/)
