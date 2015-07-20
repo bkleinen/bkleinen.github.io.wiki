@@ -18,8 +18,8 @@ neue einzurichten, notfalls über Skype.
 | Wed | 22.7.  | 13:15-13:30 | IC1     | Manuel Rother    |
 | Wed | 22.7.  | 13:30-13:45 | IC      | Christoph Franke |
 | Wed | 22.7.  | 13:45-14:00 | MA      | Eddy und Michael |
-| Wed | 22.7.  | 14:00-14:15 |         |                  |
-| Wed | 22.7.  | 14:14-14:30 |         |                  |
+| Wed | 22.7.  | 14:00-14:15 | BA      | Michael S.       |
+| Wed | 22.7.  | 14:14-14:30 | .       |                  |
 | --- | ------ | ---         | ---     | ---              |
 | Wed | 29.7.  | 12:45-13:00 |         |                  |
 | Wed | 29.7.  | 13:00-13:15 |         |                  |
