@@ -10,19 +10,22 @@ bitte selbst keine neuen Slots eintragen, die stehen dann nicht in meinem Kalend
 Wenn hier zuwenig Termine stehen, bitte eine kurze mail, dann versuche ich
 neue einzurichten, notfalls über Skype.
 
+Bachelor- und Masterarbeiten: Inzwischen habe ich 10 Leute, und habe damit
+im kommenden Semester keine weiteren Kapazitäten für Abschlussarbeiten mehr!
+(ICs schon.)
+
 | Day | Date   | Time        | Comment | Name             |
 |:----|:-------|:------------|:--------|:-----------------|
-| --- | ------ | ---         | ---     | ---              |
 | Wed | 22.7.  | 12:45-13:00 | BA      | Moreno G.        |
 | Wed | 22.7.  | 13:00-13:15 | IC      | Anne K.          |
 | Wed | 22.7.  | 13:15-13:30 | IC1     | Manuel Rother    |
 | Wed | 22.7.  | 13:30-13:45 | IC      | Christoph Franke |
 | Wed | 22.7.  | 13:45-14:00 | MA      | Eddy und Michael |
 | Wed | 22.7.  | 14:00-14:15 | BA      | Michael S.       |
-| Wed | 22.7.  | 14:14-14:30 | BA      | Wendy L.               |
+| Wed | 22.7.  | 14:14-14:30 | BA      | Wendy L.         |
 | --- | ------ | ---         | ---     | ---              |
-| Wed | 29.7.  | 12:45-13:00 |BA       |EK                |
-| Wed | 29.7.  | 13:00-13:15 |MA       |Christian N.      |
+| Wed | 29.7.  | 12:45-13:00 | BA      | EK               |
+| Wed | 29.7.  | 13:00-13:15 | MA      | Christian N.     |
 | Wed | 29.7.  | 13:15-13:30 |         |                  |
 | Wed | 29.7.  | 13:30-13:45 |         |                  |
 
