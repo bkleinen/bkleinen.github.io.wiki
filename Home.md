@@ -26,7 +26,7 @@ im kommenden Semester keine weiteren Kapazitäten für Abschlussarbeiten mehr!
 | --- | ------ | ---         | ---     | ---              |
 | Wed | 29.7.  | 12:45-13:00 | BA      | EK               |
 | Wed | 29.7.  | 13:00-13:15 | MA      | Christian N.     |
-| Wed | 29.7.  | 13:15-13:30 |         |                  |
+| Wed | 29.7.  | 13:15-13:30 | BA      | Moreno G.        |
 | Wed | 29.7.  | 13:30-13:45 |         |                  |
 
 
