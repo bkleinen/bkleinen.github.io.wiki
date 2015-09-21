@@ -29,7 +29,7 @@ im kommenden Semester keine weiteren Kapazitäten für Abschlussarbeiten mehr!
 | Wed   | 21.10.  | 13:00-13:15   |  IC     |  F. Griewald   |
 | Wed   | 21.10.  | 13:15-13:30   |  IC     |  Deniz         |
 | :---- | :------ | :------------ | :---    | :------------- |
-| Tue   | 27.10.  | 14:30-14:45   |         |                |
+| Tue   | 27.10.  | 14:30-14:45   |  IC     |  Chr. Franke   |
 | Tue   | 27.10.  | 14:45-15:00   |         |                |
 | Tue   | 27.10.  | 15:00-15:15   |         |                |
 | Tue   | 27.10.  | 15:15-15:30   |         |                |
