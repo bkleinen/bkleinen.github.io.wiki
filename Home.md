@@ -14,22 +14,35 @@ Bachelor- und Masterarbeiten: Inzwischen habe ich 10 Leute, und habe damit
 im kommenden Semester keine weiteren Kapazitäten für Abschlussarbeiten mehr!
 (ICs schon.)
 
-| Day | Date   | Time        | Comment | Name             |
-|:----|:-------|:------------|:--------|:-----------------|
-| Wed | 22.7.  | 12:45-13:00 | BA      | Moreno G.        |
-| Wed | 22.7.  | 13:00-13:15 | IC      | Anne K.          |
-| Wed | 22.7.  | 13:15-13:30 | IC1     | Manuel Rother    |
-| Wed | 22.7.  | 13:30-13:45 | IC      | Christoph Franke |
-| Wed | 22.7.  | 13:45-14:00 | MA      | Eddy und Michael |
-| Wed | 22.7.  | 14:00-14:15 | BA      | Michael S.       |
-| Wed | 22.7.  | 14:14-14:30 | BA      | Wendy L.         |
-| --- | ------ | ---         | ---     | ---              |
-| Wed | 29.7.  | 12:45-13:00 | BA      | EK               |
-| Wed | 29.7.  | 13:00-13:15 | MA      | Christian N.     |
-| Wed | 29.7.  | 13:15-13:30 | BA      | Moreno G.        |
-| Wed | 29.7.  | 13:30-13:45 | MA      | Marius R.                 |
-
-
+| Day   | Date    | Time          | Comment | Name           |
+|:------|:--------|:--------------|:--------|:---------------|
+| Tue   | 20.10.  | 14:30-14:45   |         |                |
+| Tue   | 20.10.  | 14:45-15:00   |         |                |
+| Tue   | 20.10.  | 15:00-15:15   |         |                |
+| Tue   | 20.10.  | 15:15-15:30   |         |                |
+| Tue   | 20.10.  | 15:30-15:45   |         |                |
+| Tue   | 20.10.  | 15:45-16:00   |         |                |
+| :---- | :------ | :------------ | :---    | :------------- |
+| Wed   | 21.10.  | 12:15-12:30   |         |                |
+| Wed   | 21.10.  | 12:30-12:45   |         |                |
+| Wed   | 21.10.  | 12:45-13:00   |         |                |
+| Wed   | 21.10.  | 13:00-13:15   |         |                |
+| Wed   | 21.10.  | 13:15-13:30   |         |                |
+| :---- | :------ | :------------ | :---    | :------------- |
+| Tue   | 27.10.  | 14:30-14:45   |         |                |
+| Tue   | 27.10.  | 14:45-15:00   |         |                |
+| Tue   | 27.10.  | 15:00-15:15   |         |                |
+| Tue   | 27.10.  | 15:15-15:30   |         |                |
+| Tue   | 27.10.  | 15:30-15:45   |         |                |
+| Tue   | 27.10.  | 15:45-16:00   |         |                |
+| :---- | :------ | :------------ | :---    | :------------- |
+| Tue   | 03.11.  | 14:30-14:45   |         |                |
+| Tue   | 03.11.  | 14:45-15:00   |         |                |
+| Tue   | 03.11.  | 15:00-15:15   |         |                |
+| Tue   | 03.11.  | 15:15-15:30   |         |                |
+| Tue   | 03.11.  | 15:30-15:45   |         |                |
+| Tue   | 03.11.  | 15:45-16:00   |         |                |
+| :---- | :------ | :------------ | :---    | :------------- |
 # Notes
 This wiki page is here to ease coordinating appointments with bachelor and master students and others (Independent Courseworks, Presentations). [Back to my Homepage](http://bkleinen.github.io/)
 
