@@ -39,7 +39,7 @@ im kommenden Semester keine weiteren Kapazitäten für Abschlussarbeiten mehr!
 | Tue   | 03.11.  | 14:30-14:45   |  IC     |   Chr. Franke  |
 | Tue   | 03.11.  | 14:45-15:00   |  IC     |   M. Rother    |
 | Tue   | 03.11.  | 15:00-15:15   |  IC     |  R. Bannat     |
-| Tue   | 03.11.  | 15:15-15:30   |         |  S. Schwartze  |
+| Tue   | 03.11.  | 15:15-15:30   |  IC     |  S. Schwartze  |
 | Tue   | 03.11.  | 15:30-15:45   |         |                |
 | Tue   | 03.11.  | 15:45-16:00   |         |                |
 | :---- | :------ | :------------ | :---    | :------------- |
