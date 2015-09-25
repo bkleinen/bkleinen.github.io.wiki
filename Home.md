@@ -17,7 +17,7 @@ im kommenden Semester keine weiteren Kapazitäten für Abschlussarbeiten mehr!
 | Day   | Date    | Time          | Comment | Name           |
 |:------|:--------|:--------------|:--------|:---------------|
 | Tue   | 20.10.  | 14:30-14:45   |  IC     | S.Dühring      |
-| Tue   | 20.10.  | 14:45-15:00   |         |                |
+| Tue   | 20.10.  | 14:45-15:00   |  IC     | S. Feldmann    |
 | Tue   | 20.10.  | 15:00-15:15   |         |                |
 | Tue   | 20.10.  | 15:15-15:30   | IC      | M. Haß         |
 | Tue   | 20.10.  | 15:30-15:45   | IC      | R. König       |
