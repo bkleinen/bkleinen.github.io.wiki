@@ -25,7 +25,7 @@ im kommenden Semester keine weiteren Kapazitäten für Abschlussarbeiten mehr!
 | :---- | :------ | :------------ | :---    | :------------- |
 | Wed   | 21.10.  | 12:15-12:30   |  IC     | S. Feldmann    |
 | Wed   | 21.10.  | 12:30-12:45   |  IC     | S. Gruschinske |
-| Wed   | 21.10.  | 12:45-13:00   |         |                |
+| Wed   | 21.10.  | 12:45-13:00   |  Thesis |  M. Seidler    |
 | Wed   | 21.10.  | 13:00-13:15   |  IC     |  F. Griewald   |
 | Wed   | 21.10.  | 13:15-13:30   |  IC     |  Deniz         |
 | :---- | :------ | :------------ | :---    | :------------- |
