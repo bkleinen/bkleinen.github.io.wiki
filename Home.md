@@ -33,7 +33,7 @@ im kommenden Semester keine weiteren Kapazitäten für Abschlussarbeiten mehr!
 | Tue   | 27.10.  | 14:45-15:00   |         |                |
 | Tue   | 27.10.  | 15:00-15:15   |  IC     |  Eckardt       |
 | Tue   | 27.10.  | 15:15-15:30   |         |                |
-| Tue   | 27.10.  | 15:30-15:45   |         |                |
+| Tue   | 27.10.  | 15:30-15:45   |   IC    | Stephan Lindauer |
 | Tue   | 27.10.  | 15:45-16:00   |  IC       |       H. Ben Amor         |
 | :---- | :------ | :------------ | :---    | :------------- |
 | Tue   | 03.11.  | 14:30-14:45   |  IC     |   Chr. Franke  |
