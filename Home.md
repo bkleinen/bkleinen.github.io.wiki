@@ -14,35 +14,37 @@ Bachelor- und Masterarbeiten: Inzwischen habe ich 10 Leute, und habe damit
 im kommenden Semester keine weiteren Kapazitäten für Abschlussarbeiten mehr!
 (ICs schon.)
 
-| Day   | Date    | Time          | Comment | Name           |
-|:------|:--------|:--------------|:--------|:---------------|
-| Tue   | 20.10.  | 14:30-14:45   |  IC     | S.Dühring      |
-| Tue   | 20.10.  | 14:45-15:00   |         |                |
-| Tue   | 20.10.  | 15:00-15:15   |  IC     | Eckardt        |
-| Tue   | 20.10.  | 15:15-15:30   | IC      | M. Haß         |
-| Tue   | 20.10.  | 15:30-15:45   | IC      | R. König       |
-| Tue   | 20.10.  | 15:45-16:00   | IC      | E. Löwen       |
-| :---- | :------ | :------------ | :---    | :------------- |
-| Wed   | 21.10.  | 12:15-12:30   |  IC     | S. Feldmann    |
-| Wed   | 21.10.  | 12:30-12:45   |  IC     | S. Gruschinske |
-| Wed   | 21.10.  | 12:45-13:00   |  Thesis |  M. Seidler    |
-| Wed   | 21.10.  | 13:00-13:15   |  IC     |  F. Griewald   |
-| Wed   | 21.10.  | 13:15-13:30   |  IC     |  Deniz         |
-| :---- | :------ | :------------ | :---    | :------------- |
-| Tue   | 27.10.  | 14:30-14:45   |         |                |
-| Tue   | 27.10.  | 14:45-15:00   |         |                |
-| Tue   | 27.10.  | 15:00-15:15   |  IC     |  Eckardt       |
-| Tue   | 27.10.  | 15:15-15:30   |         |                |
-| Tue   | 27.10.  | 15:30-15:45   |   IC    | Stephan Lindauer |
-| Tue   | 27.10.  | 15:45-16:00   |  IC       |       H. Ben Amor         |
-| :---- | :------ | :------------ | :---    | :------------- |
-| Tue   | 03.11.  | 14:30-14:45   |  IC     |   Chr. Franke  |
-| Tue   | 03.11.  | 14:45-15:00   |  IC     |   M. Rother    |
-| Tue   | 03.11.  | 15:00-15:15   |  IC     |  R. Bannat     |
-| Tue   | 03.11.  | 15:15-15:30   |  IC     |  S. Schwartze  |
-| Tue   | 03.11.  | 15:30-15:45   |         |                |
-| Tue   | 03.11.  | 15:45-16:00   |         |                |
-| :---- | :------ | :------------ | :---    | :------------- |
+<span color="red">Please check back here shortly before in case I needed to reschedule.</span>
+
+| Day   | Date    | Time          | Comment | Name             |
+|:------|:--------|:--------------|:--------|:-----------------|
+| Tue   | 20.10.  | 14:30-14:45   | IC      | S.Dühring        |
+| Tue   | 20.10.  | 14:45-15:00   |         |                  |
+| Tue   | 20.10.  | 15:00-15:15   | IC      | Eckardt          |
+| Tue   | 20.10.  | 15:15-15:30   | IC      | M. Haß           |
+| Tue   | 20.10.  | 15:30-15:45   | IC      | R. König         |
+| Tue   | 20.10.  | 15:45-16:00   | IC      | E. Löwen         |
+| :---- | :------ | :------------ | :---    | :-------------   |
+| Wed   | 21.10.  | 12:15-12:30   | IC      | S. Feldmann      |
+| Wed   | 21.10.  | 12:30-12:45   | IC      | S. Gruschinske   |
+| Wed   | 21.10.  | 12:45-13:00   | Thesis  | M. Seidler       |
+| Wed   | 21.10.  | 13:00-13:15   | IC      | F. Griewald      |
+| Wed   | 21.10.  | 13:15-13:30   | IC      | Deniz            |
+| :---- | :------ | :------------ | :---    | :-------------   |
+| Tue   | 27.10.  | 14:30-14:45   |         |                  |
+| Tue   | 27.10.  | 14:45-15:00   |         |                  |
+| Tue   | 27.10.  | 15:00-15:15   | IC      | Eckardt          |
+| Tue   | 27.10.  | 15:15-15:30   |         |                  |
+| Tue   | 27.10.  | 15:30-15:45   | IC      | Stephan Lindauer |
+| Tue   | 27.10.  | 15:45-16:00   | IC      | H. Ben Amor      |
+| :---- | :------ | :------------ | :---    | :-------------   |
+| Tue   | 03.11.  | 14:30-14:45   | IC      | Chr. Franke      |
+| Tue   | 03.11.  | 14:45-15:00   | IC      | M. Rother        |
+| Tue   | 03.11.  | 15:00-15:15   | IC      | R. Bannat        |
+| Tue   | 03.11.  | 15:15-15:30   | IC      | S. Schwartze     |
+| Tue   | 03.11.  | 15:30-15:45   |         |                  |
+| Tue   | 03.11.  | 15:45-16:00   |         |                  |
+| :---- | :------ | :------------ | :---    | :-------------   |
 # Notes
 This wiki page is here to ease coordinating appointments with bachelor and master students and others (Independent Courseworks, Presentations). [Back to my Homepage](http://bkleinen.github.io/)
 
