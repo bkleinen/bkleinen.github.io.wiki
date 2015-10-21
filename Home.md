@@ -18,19 +18,6 @@ im kommenden Semester keine weiteren Kapazitäten für Abschlussarbeiten mehr!
 
 | Day   | Date    | Time          | Comment | Name             |
 |:------|:--------|:--------------|:--------|:-----------------|
-| Tue   | 20.10.  | 14:30-14:45   | IC      | S.Dühring        |
-| Tue   | 20.10.  | 14:45-15:00   |         |                  |
-| Tue   | 20.10.  | 15:00-15:15   | IC      | Eckardt          |
-| Tue   | 20.10.  | 15:15-15:30   | IC      | M. Haß           |
-| Tue   | 20.10.  | 15:30-15:45   | IC      | R. König         |
-| Tue   | 20.10.  | 15:45-16:00   | IC      | E. Löwen         |
-| :---- | :------ | :------------ | :---    | :-------------   |
-| Wed   | 21.10.  | 12:15-12:30   | IC      | S. Feldmann      |
-| Wed   | 21.10.  | 12:30-12:45   | IC      | S. Gruschinske   |
-| Wed   | 21.10.  | 12:45-13:00   | Thesis  | M. Seidler       |
-| Wed   | 21.10.  | 13:00-13:15   | IC      | F. Griewald      |
-| Wed   | 21.10.  | 13:15-13:30   | IC      | Deniz            |
-| :---- | :------ | :------------ | :---    | :-------------   |
 | Tue   | 27.10.  | 15:00-15:15   | IC      | Eckardt          |
 | Tue   | 27.10.  | 15:15-15:30   |         |                  |
 | Tue   | 27.10.  | 15:30-15:45   | IC      | Stephan Lindauer |
@@ -66,3 +53,19 @@ wait a bit.
 (You need to be logged in to GitHub in order to edit this page)
 
 Note: one slot is for one person. If there's two names, this is a group preparing a presentation - don't put your name to other names if you don't intent to share their subject!
+
+## History
+| Day   | Date    | Time          | Comment | Name             |
+|:------|:--------|:--------------|:--------|:-----------------|
+| Tue   | 20.10.  | 14:30-14:45   | IC      | S.Dühring        |
+| Tue   | 20.10.  | 14:45-15:00   |         |                  |
+| Tue   | 20.10.  | 15:00-15:15   | IC      | Eckardt          |
+| Tue   | 20.10.  | 15:15-15:30   | IC      | M. Haß           |
+| Tue   | 20.10.  | 15:30-15:45   | IC      | R. König         |
+| Tue   | 20.10.  | 15:45-16:00   | IC      | E. Löwen         |
+| :---- | :------ | :------------ | :---    | :-------------   |
+| Wed   | 21.10.  | 12:15-12:30   | IC      | S. Feldmann      |
+| Wed   | 21.10.  | 12:30-12:45   | IC      | S. Gruschinske   |
+| Wed   | 21.10.  | 12:45-13:00   | Thesis  | M. Seidler       |
+| Wed   | 21.10.  | 13:00-13:15   | IC      | F. Griewald      |
+| Wed   | 21.10.  | 13:15-13:30   | IC      | Deniz            |
