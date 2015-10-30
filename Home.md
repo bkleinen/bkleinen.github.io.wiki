@@ -28,7 +28,7 @@ im kommenden Semester keine weiteren Kapazitäten für Abschlussarbeiten mehr!
 | Tue   | 03.11.  | 15:00-15:15   | IC      | R. Bannat        |
 | Tue   | 03.11.  | 15:15-15:30   | IC      | S. Schwartze     |
 | Tue   | 03.11.  | 15:30-15:45   | IC      | Eckardt          |
-| Tue   | 03.11.  | 15:45-16:00   |         |                  |
+| Tue   | 03.11.  | 15:45-16:00   | IC      | S. Renner        |
 | :---- | :------ | :------------ | :---    | :-------------   |
 # Notes
 This wiki page is here to ease coordinating appointments with bachelor and master students and others (Independent Courseworks, Presentations). [Back to my Homepage](http://bkleinen.github.io/)
