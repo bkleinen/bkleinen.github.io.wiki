@@ -18,7 +18,7 @@ im kommenden Semester keine weiteren Kapazitäten für Abschlussarbeiten mehr!
 
 | Day   | Date    | Time          | Comment | Name           |
 |:------|:--------|:--------------|:--------|:---------------|
-| Tue   | 01.12.  | 11:45-12:00   |         |                |
+| Tue   | 01.12.  | 11:45-12:00   | Thesis  | M.Seidler      |
 | Tue   | 01.12.  | 13:00-12:15   |         |                |
 | Tue   | 01.12.  | 13:15-12:30   |         |                |
 | :---- | :------ | :------------ | :---    | :------------- |
