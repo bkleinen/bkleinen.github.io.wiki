@@ -16,9 +16,10 @@ im kommenden Semester keine weiteren Kapazitäten für Abschlussarbeiten mehr!
 
 <span color="red">Please check back here shortly before in case I needed to reschedule.</span>
 
+
 | Day     | Date      | Time            | Comment | Name             |
 |:--------|:----------|:----------------|:--------|:-----------------|
-| Tue     | 15.12.    | 11:45-12:00     |         |                  |
+| Tue     | 15.12.    | 11:45-12:00     | Thesis  | M.Seidler        |
 | Tue     | 15.12.    | 12:00-12:15     |         |                  |
 | Tue     | 15.12.    | 12:15-12:30     |         |                  |
 | :------ | :-------- | :-------------- | :-----  | :--------------- |
