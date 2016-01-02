@@ -10,33 +10,25 @@ bitte selbst keine neuen Slots eintragen, die stehen dann nicht in meinem Kalend
 Wenn hier zuwenig Termine stehen, bitte eine kurze mail, dann versuche ich
 neue einzurichten, notfalls über Skype.
 
-Bachelor- und Masterarbeiten: Inzwischen habe ich 10 Leute, und habe damit
-im kommenden Semester keine weiteren Kapazitäten für Abschlussarbeiten mehr!
-(ICs schon.)
-
 <span color="red">Please check back here shortly before in case I needed to reschedule.</span>
 
-
-| Day     | Date      | Time            | Comment | Name             |
-|:--------|:----------|:----------------|:--------|:-----------------|
-| Tue     | 15.12.    | 11:45-12:00     | Thesis  | M.Seidler        |
-| Tue     | 15.12.    | 12:00-12:15     |         |                  |
-| Tue     | 15.12.    | 12:15-12:30     |         |                  |
-| :------ | :-------- | :-------------- | :-----  | :--------------- |
-| Tue     | 22.12.    | 15:00-15:15     |         |   Asiel               |
-| Tue     | 22.12.    | 15:15-15:30     |         |                  |
-| Tue     | 22.12.    | 15:30-15:45     |         |                  |
-| Tue     | 22.12.    | 15:45-16:00     |         |                  |
-| :----   | :------   | :------------   | :---    | :-------------   |
-| Tue     | 05.01.    | 11:45-12:00     |         |                  |
-| Tue     | 05.01.    | 12:00-12:15     |         |                  |
-| Tue     | 05.01.    | 12:15-12:30     |         | Materne                 |
-| :----   | :------   | :------------   | :---    | :-------------   |
-| Tue     | 12.01.    | 11:45-12:00     | Thesis  | Ben              |
-| Tue     | 12.01.    | 12:00-12:15     |         |                  |
-| Tue     | 12.01.    | 12:15-12:30     |         |                  |
-| :----   | :------   | :------------   | :---    | :-------------   |
-
+| Day       | Date        | Time                                                | Comment  | Name               |
+|:----------|:------------|:----------------------------------------------------|:---------|:-------------------|
+| Tue       | 05.01.      | 11:45-12:00                                         |          |                    |
+| Tue       | 05.01.      | 12:00-12:15                                         |          |                    |
+| Tue       | 05.01.      | 12:15-12:30                                         |          | Materne            |
+| :----     | :------     | :------------                                       | :---     | :-------------     |
+| Tue       | 12.01.      | 11:45-12:00  *might need to reschedule on 12/01!*   | Thesis   | Ben                |
+| Tue       | 12.01.      | 12:00-12:15  *might need to reschedule on 12/01!*   |          |                    |
+| Tue       | 12.01.      | 12:15-12:30  *might need to reschedule on 12/01!*   |          |                    |
+| :-------- | :---------- | :-------------------------------------------------- | :------- | :----------------- |
+| Tue       | 17.01       | 11:45-12:00                                         |          |                    |
+| Tue       | 17.01       | 12:00-12:15                                         |          |                    |
+| Tue       | 17.01       | 12:15-12:30                                         |          |                    |
+| :------   | :--------   | :--------------                                     | :-----   | :---------------   |
+| Tue       | 26.01.      | 11:45-12:00                                         |          |                    |
+| Tue       | 26.01.      | 12:00-12:15                                         |          |                    |
+| Tue       | 26.01.      | 12:15-12:30                                         |          |                    |
 
 # Notes
 This wiki page is here to ease coordinating appointments with bachelor and master students and others (Independent Courseworks, Presentations). [Back to my Homepage](http://bkleinen.github.io/)
