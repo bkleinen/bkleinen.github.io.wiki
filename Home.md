@@ -28,7 +28,7 @@ neue einzurichten, notfalls über Skype.
 | :------   | :--------   | :--------------                                     | :-----   | :---------------   |
 | Tue       | 26.01.      | 11:45-12:00                                         |          |                    |
 | Tue       | 26.01.      | 12:00-12:15                                         |          |                    |
-| Tue       | 26.01.      | 12:15-12:30                                         |          |                    |
+| Tue       | 26.01.      | 12:15-12:30                                         |    IC      |           Christina         |
 
 # Notes
 This wiki page is here to ease coordinating appointments with bachelor and master students and others (Independent Courseworks, Presentations). [Back to my Homepage](http://bkleinen.github.io/)
