@@ -22,9 +22,9 @@ neue einzurichten, notfalls über Skype.
 | Tue       | 12.01.      | 12:00-12:15  *might need to reschedule on 12/01!*   | Thesis   | lhaase                   |
 | Tue       | 12.01.      | 12:15-12:30  *might need to reschedule on 12/01!*   |   Thesis |   Materne          |
 | :-------- | :---------- | :-------------------------------------------------- | :------- | :----------------- |
-| Tue       | 17.01       | 11:45-12:00                                         |  Thesis  | My Trang           |
-| Tue       | 17.01       | 12:00-12:15                                         |   IC     | Anne K.                   |
-| Tue       | 17.01       | 12:15-12:30                                         | Thesis   | Thuy-Vi Vo         |
+| Tue       | 19.01       | 11:45-12:00                                         |  Thesis  | My Trang           |
+| Tue       | 19.01       | 12:00-12:15                                         |   IC     | Anne K.                   |
+| Tue       | 19.01       | 12:15-12:30                                         | Thesis   | Thuy-Vi Vo         |
 | :------   | :--------   | :--------------                                     | :-----   | :---------------   |
 | Tue       | 26.01.      | 11:45-12:00                                         |          |                    |
 | Tue       | 26.01.      | 12:00-12:15                                         |          |                    |
