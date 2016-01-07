@@ -26,7 +26,7 @@ neue einzurichten, notfalls über Skype.
 | Tue       | 19.01       | 12:00-12:15                                         |   IC     | Anne K.                   |
 | Tue       | 19.01       | 12:15-12:30                                         | Thesis   | Thuy-Vi Vo         |
 | :------   | :--------   | :--------------                                     | :-----   | :---------------   |
-| Tue       | 26.01.      | 11:45-12:00                                         |          |                    |
+| Tue       | 26.01.      | 11:45-12:00                                         | Thesis   | Eckardt            |
 | Tue       | 26.01.      | 12:00-12:15                                         |          |                    |
 | Tue       | 26.01.      | 12:15-12:30                                         |    IC      |           Christina         |
 
