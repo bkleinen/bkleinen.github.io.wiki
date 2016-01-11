@@ -21,21 +21,21 @@ neue einzurichten, notfalls über Skype.
 | Tue       | 12.01.      | 11:35-11:45                                         |          |                    |
 | Tue       | 12.01.      | 11:45-12:00                                         | Thesis   | Ben                |
 | Tue       | 12.01.      | 12:00-12:15                                         | Thesis   | lhaase             |
-| Tue       | 12.01.      | 12:15-12:30                                         | |           |
+| Tue       | 12.01.      | 12:15-12:30                                         |          |                    |
 | :-------- | :---------- | :-------------------------------------------------- | :------- | :----------------- |
 | Tue       | 19.01.      | 11:35-11:45                                         |          |                    |
 | Tue       | 19.01       | 11:45-12:00                                         | Thesis   | My Trang           |
 | Tue       | 19.01       | 12:00-12:15                                         | IC       | Anne K.            |
 | Tue       | 19.01       | 12:15-12:30                                         | Thesis   | Thuy-Vi Vo         |
 | Tue       | 19.01       | 12:30-12:40                                         |          |                    |
-| Tue       | 19.01       | 12:40-12:50                                         |          |                    |
+| Tue       | 19.01       | 12:40-12:50                                         | Thesis   | Materne            |
 | :----     | :-------    | :------------                                       | :------- | :----------        |
 | Tue       | 26.01.      | 11:35-11:45                                         |          |                    |
 | Tue       | 26.01.      | 11:45-12:00                                         | Thesis   | Eckardt            |
 | Tue       | 26.01.      | 12:00-12:15                                         | Thesis   | Elias              |
 | Tue       | 26.01.      | 12:15-12:30                                         | IC       | Christina          |
 | Tue       | 26.01       | 12:30-12:40                                         |          |                    |
-| Tue       | 26.01       | 12:40-12:50                                         |          |                    |
+| Tue       | 26.01       | 12:40-12:50                                         | Thesis   | Materne            |
 
 # Notes
 This wiki page is here to ease coordinating appointments with bachelor and master students and others (Independent Courseworks, Presentations). [Back to my Homepage](http://bkleinen.github.io/)
