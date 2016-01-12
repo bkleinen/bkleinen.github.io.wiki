@@ -27,7 +27,7 @@ neue einzurichten, notfalls über Skype.
 | Tue       | 19.01       | 11:45-12:00                                         | Thesis   | My Trang           |
 | Tue       | 19.01       | 12:00-12:15                                         | IC       | Anne K.            |
 | Tue       | 19.01       | 12:15-12:30                                         | Thesis   | Thuy-Vi Vo         |
-| Tue       | 19.01       | 12:30-12:40                                         |          |                    |
+| Tue       | 19.01       | 12:30-12:40                                         | Thesis   | Martin B.          |
 | Tue       | 19.01       | 12:40-12:50                                         | Thesis   | Materne            |
 | :----     | :-------    | :------------                                       | :------- | :----------        |
 | Tue       | 26.01.      | 11:35-11:45                                         |          |                    |
