@@ -21,7 +21,7 @@ neue einzurichten, notfalls über Skype.
 | Tue   | 19.01    | 12:30-12:40   | Thesis   | Martin B.       |
 | Tue   | 19.01    | 12:40-12:50   | Thesis   | Materne         |
 | Tue   | 19.01    | 13:30-13:45   | Thesis   | LE              |
-| Tue   | 19.01    | 13:45-14:00   | Thesis   |                 |
+| Tue   | 19.01    | 13:45-14:00   | Thesis   | Stadler         |
 | Tue   | 19.01    | 14:00-14:15   | Thesis   | IS              |
 | :---- | :------- | :------------ | :------- | :----------     |
 | Tue   | 26.01.   | 11:35-11:45   | Thesis   | Sascha Feldmann |
