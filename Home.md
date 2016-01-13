@@ -25,7 +25,7 @@ neue einzurichten, notfalls über Skype.
 | Tue   | 19.01    | 14:00-14:15   | Thesis   | IS              |
 | :---- | :------- | :------------ | :------- | :----------     |
 | Tue   | 26.01.   | 11:35-11:45   | Thesis   | Sascha Feldmann |
-| Tue   | 26.01.   | 11:45-12:00   | Thesis   | Eckardt         |
+| Tue   | 26.01.   | 11:45-12:00   | Thesis   | LE              |
 | Tue   | 26.01.   | 12:00-12:15   | Thesis   | Elias           |
 | Tue   | 26.01.   | 12:15-12:30   | IC       | Christina       |
 | Tue   | 26.01    | 12:30-12:40   |          |                 |
