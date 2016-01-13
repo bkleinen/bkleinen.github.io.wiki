@@ -28,7 +28,7 @@ neue einzurichten, notfalls über Skype.
 | Tue   | 26.01.   | 11:45-12:00   | Thesis   | LE              |
 | Tue   | 26.01.   | 12:00-12:15   | Thesis   | Elias           |
 | Tue   | 26.01.   | 12:15-12:30   | IC       | Christina       |
-| Tue   | 26.01    | 12:30-12:40   |          |                 |
+| Tue   | 26.01    | 12:30-12:40   | Thesis   | Emmanuel        |
 | Tue   | 26.01    | 12:40-12:50   | Thesis   | Materne         |
 
 # Notes
