@@ -12,30 +12,24 @@ neue einzurichten, notfalls über Skype.
 
 <span color="red">Please check back here shortly before in case I needed to reschedule.</span>
 
-| Day       | Date        | Time                                                | Comment  | Name               |
-|:----------|:------------|:----------------------------------------------------|:---------|:-------------------|
-| Tue       | 05.01.      | 11:45-12:00                                         |          |                    |
-| Tue       | 05.01.      | 12:00-12:15                                         |          |                    |
-| Tue       | 05.01.      | 12:15-12:30                                         |          |                    |
-| :----     | :------     | :------------                                       | :---     | :-------------     |
-| Tue       | 12.01.      | 11:35-11:45                                         |M-Thesis    | Ben Amor              |
-| Tue       | 12.01.      | 11:45-12:00                                         | Thesis   | Ben                |
-| Tue       | 12.01.      | 12:00-12:15                                         | Thesis   | lhaase             |
-| Tue       | 12.01.      | 12:15-12:30                                         |          |                    |
-| :-------- | :---------- | :-------------------------------------------------- | :------- | :----------------- |
-| Tue       | 19.01.      | 11:35-11:45                                         | Thesis   | Stefan S.                   |
-| Tue       | 19.01       | 11:45-12:00                                         | Thesis   | My Trang           |
-| Tue       | 19.01       | 12:00-12:15                                         | IC       | Anne K.            |
-| Tue       | 19.01       | 12:15-12:30                                         | Thesis   | Thuy-Vi Vo         |
-| Tue       | 19.01       | 12:30-12:40                                         | Thesis   | Martin B.          |
-| Tue       | 19.01       | 12:40-12:50                                         | Thesis   | Materne            |
-| :----     | :-------    | :------------                                       | :------- | :----------        |
-| Tue       | 26.01.      | 11:35-11:45                                         | Thesis   | Sascha Feldmann    |
-| Tue       | 26.01.      | 11:45-12:00                                         | Thesis   | Eckardt            |
-| Tue       | 26.01.      | 12:00-12:15                                         | Thesis   | Elias              |
-| Tue       | 26.01.      | 12:15-12:30                                         | IC       | Christina          |
-| Tue       | 26.01       | 12:30-12:40                                         |          |                    |
-| Tue       | 26.01       | 12:40-12:50                                         | Thesis   | Materne            |
+| Day   | Date     | Time          | Comment  | Name            |
+|:------|:---------|:--------------|:---------|:----------------|
+| Tue   | 19.01.   | 11:35-11:45   | Thesis   | Stefan S.       |
+| Tue   | 19.01    | 11:45-12:00   | Thesis   | My Trang        |
+| Tue   | 19.01    | 12:00-12:15   | IC       | Anne K.         |
+| Tue   | 19.01    | 12:15-12:30   | Thesis   | Thuy-Vi Vo      |
+| Tue   | 19.01    | 12:30-12:40   | Thesis   | Martin B.       |
+| Tue   | 19.01    | 12:40-12:50   | Thesis   | Materne         |
+| Tue   | 19.01    | 13:30-13:45   | Thesis   | LE              |
+| Tue   | 19.01    | 13:45-14:00   | Thesis   |                 |
+| Tue   | 19.01    | 14:00-14:15   | Thesis   | IS              |
+| :---- | :------- | :------------ | :------- | :----------     |
+| Tue   | 26.01.   | 11:35-11:45   | Thesis   | Sascha Feldmann |
+| Tue   | 26.01.   | 11:45-12:00   | Thesis   | Eckardt         |
+| Tue   | 26.01.   | 12:00-12:15   | Thesis   | Elias           |
+| Tue   | 26.01.   | 12:15-12:30   | IC       | Christina       |
+| Tue   | 26.01    | 12:30-12:40   |          |                 |
+| Tue   | 26.01    | 12:40-12:50   | Thesis   | Materne         |
 
 # Notes
 This wiki page is here to ease coordinating appointments with bachelor and master students and others (Independent Courseworks, Presentations). [Back to my Homepage](http://bkleinen.github.io/)
