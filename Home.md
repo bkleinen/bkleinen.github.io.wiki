@@ -30,7 +30,7 @@ neue einzurichten, notfalls über Skype.
 | Tue       | 19.01       | 12:30-12:40                                         | Thesis   | Martin B.          |
 | Tue       | 19.01       | 12:40-12:50                                         | Thesis   | Materne            |
 | :----     | :-------    | :------------                                       | :------- | :----------        |
-| Tue       | 26.01.      | 11:35-11:45                                         |          |                    |
+| Tue       | 26.01.      | 11:35-11:45                                         | Thesis   | Sascha Feldmann    |
 | Tue       | 26.01.      | 11:45-12:00                                         | Thesis   | Eckardt            |
 | Tue       | 26.01.      | 12:00-12:15                                         | Thesis   | Elias              |
 | Tue       | 26.01.      | 12:15-12:30                                         | IC       | Christina          |
