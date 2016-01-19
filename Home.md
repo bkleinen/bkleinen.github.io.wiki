@@ -14,7 +14,7 @@ neue einzurichten, notfalls über Skype.
 
 | Day   | Date     | Time                    | Comment  | Name              |
 |:------|:---------|:------------------------|:---------|:------------------|
-| Tue   | 19.01.   | 11:35-11:45             | Thesis   | Stefan S.         |
+| Tue   | 19.01.   | 11:35-11:45             |          |                   |
 | Tue   | 19.01    | 11:45-12:00             | Thesis   | My Trang          |
 | Tue   | 19.01    | 13:30-13:45             | Thesis   | LE                |
 | Tue   | 19.01    | 13:45-14:00             | Thesis   | Houssein B. Amor  |
