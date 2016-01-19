@@ -20,9 +20,9 @@ neue einzurichten, notfalls über Skype.
 | Tue   | 19.01    | 13:45-14:00             | Thesis   | Houssein B. Amor  |
 | Tue   | 19.01    | 14:00-14:15             | Thesis   | IS                |
 | Tue   | 19.01    | 16:30-16:40 VERSCHOBEN! | IC       | Anne K.           |
-| Tue   | 19.01    | 16:40-16:50 VERSCHOBEN! |          |                   |
-| Tue   | 19.01    | 16:55-17:05 VERSCHOBEN! | Thesis   | Martin B.         |
-| Tue   | 19.01    | 17:05-16:15 VERSCHOBEN! | | |
+| Tue   | 19.01    | 16:40-16:50 VERSCHOBEN! | Thesis   | Martin B.         |  
+| Tue   | 19.01    | 16:55-17:05 VERSCHOBEN! |          |                   |
+| Tue   | 19.01    | 17:05-16:15 VERSCHOBEN! |          |                   |
 | :---- | :------- | :------------           | :------- | :---------------- |
 | Tue   | 26.01.   | 11:35-11:45             | Thesis   | Sascha Feldmann   |
 | Tue   | 26.01.   | 11:45-12:00             | Thesis   | LE                |
