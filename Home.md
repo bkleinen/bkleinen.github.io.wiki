@@ -25,7 +25,7 @@ neue einzurichten, notfalls über Skype.
 | Tue   | 19.01    | 17:05-16:15 VERSCHOBEN! |          |                   |
 | :---- | :------- | :------------           | :------- | :---------------- |
 | Tue   | 26.01.   | 11:35-11:45             | Thesis   | Sascha Feldmann   |
-| Tue   | 26.01.   | 11:45-12:00             | Thesis   | LE                |
+| Tue   | 26.01.   | 11:45-12:00             |          |                   |
 | Tue   | 26.01.   | 12:00-12:15             | Thesis   | Elias             |
 | Tue   | 26.01.   | 12:15-12:30             | IC       | Christina         |
 | Tue   | 26.01    | 12:30-12:40             | Thesis   | Emmanuel          |
