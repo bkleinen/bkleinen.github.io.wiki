@@ -30,6 +30,7 @@ neue einzurichten, notfalls über Skype.
 | Tue   | 26.01.   | 12:15-12:30             | IC       | Christina         |
 | Tue   | 26.01    | 12:30-12:40             | Thesis   | Emmanuel          |
 | Tue   | 26.01    | 12:40-12:50             | Thesis   | Materne           |
+| Tue   | (26.01.?)| ???                     | Thesis   | Stefan Meiwald    |
 
 # Notes
 This wiki page is here to ease coordinating appointments with bachelor and master students and others (Independent Courseworks, Presentations). [Back to my Homepage](http://bkleinen.github.io/)
