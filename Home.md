@@ -1,3 +1,4 @@
+
 # Appointments
 Just put your name in a free slot. [Please read the Notes](#notes)!
 <br/>[Back to my Homepage](http://bkleinen.github.io/)
@@ -12,27 +13,27 @@ neue einzurichten, notfalls über Skype.
 
 <span color="red">Please check back here shortly before in case I needed to reschedule.</span>
 
-| Day   | Date     | Time          | Comment  | Name              |
-|:------|:---------|:--------------|:---------|:------------------|
-| Tue   | 26.01.   | 11:35-11:45   | Thesis   | Sascha Feldmann   |
-| Tue   | 26.01.   | 11:45-12:00   | IC       | Em R.             |
-| Tue   | 26.01.   | 12:00-12:15   | Thesis   | Elias             |
-| Tue   | 26.01.   | 13:00-13:10   |          |                   |
-| Tue   | 26.01.   | 13:15-13:30   | IC       | Christina         |
-| Tue   | 26.01    | 13:30-13:40   | Thesis   | Emmanuel          |
-| Tue   | 26.01    | 13:40-13:50   | Thesis   | Materne           |
-| :---- | :------- | :------------ | :------- | :---------------- |
-| Tue   | 02.02.   | 11:35-11:45   |          |                   |
-| Tue   | 02.02.   | 11:45-11:55   |          |                   |
-| Tue   | 02.02.   | 11:55-12:05   |          |                   |
-| Tue   | 02.02.   | 12:05-12:15   |          |                   |
-| Tue   | 02.02.   | 12:15-12:25   |          |                   |
-| :---- | :------- | :------------ | :------- | :---------------- |
-| Tue   | 09.02.   | 11:35-11:45   |          |                   |
-| Tue   | 09.02.   | 11:45-11:55   |          |                   |
-| Tue   | 09.02.   | 11:55-12:05   |          |                   |
-| Tue   | 09.02.   | 12:05-12:15   |          |                   |
-| Tue   | 09.02.   | 12:15-12:25   |          |                   |
+| Day     | Date       | Time            | Comment    | Name                |
+|:--------|:-----------|:----------------|:-----------|:--------------------|
+| Tue     | 26.01.     | 11:35-11:45     | Thesis     | Sascha Feldmann     |
+| Tue     | 26.01.     | 11:45-12:00     | IC         | Em R.               |
+| Tue     | 26.01.     | 12:00-12:15     | Thesis     | Elias               |
+| Tue     | 26.01.     | 12:15-12:30     | IC         | Christina           |
+| Tue     | 26.01      | 12:30-12:40     | Thesis     | Emmanuel            |
+| Tue     | 26.01      | 12:40-12:50     | Thesis     | Materne             |
+| Tue     | (26.01.?)  | ???             | Thesis     | Stefan Meiwald      |
+| :------ | :--------- | :-------------- | :--------- | :------------------ |
+| Tue     | 02.02.     | 11:35-11:45     |            |                     |
+| Tue     | 02.02.     | 11:45-11:55     |            |                     |
+| Tue     | 02.02.     | 11:55-12:05     |            |                     |
+| Tue     | 02.02.     | 12:05-12:15     |            |                     |
+| Tue     | 02.02.     | 12:15-12:25     |            |                     |
+| :----   | :-------   | :------------   | :-------   | :----------------   |
+| Tue     | 09.02.     | 11:35-11:45     |            |                     |
+| Tue     | 09.02.     | 11:45-11:55     |            |                     |
+| Tue     | 09.02.     | 11:55-12:05     |            |                     |
+| Tue     | 09.02.     | 12:05-12:15     |            |                     |
+| Tue     | 09.02.     | 12:15-12:25     |            |                     |
 
 # Notes
 This wiki page is here to ease coordinating appointments with bachelor and master students and others (Independent Courseworks, Presentations). [Back to my Homepage](http://bkleinen.github.io/)
