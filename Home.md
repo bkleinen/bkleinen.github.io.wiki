@@ -21,7 +21,7 @@ neue einzurichten, notfalls über Skype.
 | Tue     | 26.01.     | 12:15-12:30     | IC         | Christina           |
 | Tue     | 26.01      | 12:30-12:40     | Thesis     | Emmanuel            |
 | Tue     | 26.01      | 12:40-12:50     | Thesis     | Ben                 
-| Tue     | (26.01.?)  | ???             | Thesis     | Stefan Meiwald      |
+| Tue     | 26.01.     | 12:50-12:55     | Thesis     | Stefan Meiwald      |
 | :------ | :--------- | :-------------- | :--------- | :------------------ |
 | Tue     | 02.02.     | 11:35-11:45     | Thesis     | Sascha Feldmann     |
 | Tue     | 02.02.     | 11:45-11:55     |            |                     |
