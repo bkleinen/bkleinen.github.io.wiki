@@ -30,7 +30,7 @@ neue einzurichten, notfalls über Skype.
 | :----   | :-------   | :------------   | :-------   | :----------------   |
 | Tue     | 09.02.     | 11:35-11:45     |    IC2     |  G. J.              |
 | Tue     | 09.02.     | 11:45-11:55     |  Thesis    |  H. Ben Amor        |
-| Tue     | 09.02.     | 11:55-12:05     |            |                     |
+| Tue     | 09.02.     | 11:55-12:05     |    IC      |  Tobias Scheck      |
 | Tue     | 09.02.     | 12:05-12:15     |  Thesis    |  Asiel              |
 | Tue     | 09.02.     | 12:15-12:25     |   Thesis   | Materne             |
 
