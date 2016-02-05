@@ -37,7 +37,7 @@ neue einzurichten, notfalls über Skype.
 ## Regular Office Hours
 | Day   | Date     | Time          | Comment  | Name              |
 |:------|:---------|:--------------|:---------|:------------------|
-| Tue   | 16.02.   | 11:35-11:50   |          |                   |
+| Tue   | 16.02.   | 11:35-11:50   | IC1      | Stefan, Michel    |
 | Tue   | 16.02.   | 11:50-12:05   |          |                   |
 | Tue   | 16.02.   | 12:05-12:20   |          |                   |
 | Tue   | 16.02.   | 12:20-12:30   |          |                   |
