@@ -13,26 +13,42 @@ neue einzurichten, notfalls über Skype.
 
 <span color="red">Please check back here shortly before in case I needed to reschedule.</span>
 
-| Day     | Date       | Time            | Comment    | Name                |
-|:--------|:-----------|:----------------|:-----------|:--------------------|
-| Tue     | 26.01.     | 11:35-11:45     | Thesis     | Sascha Feldmann     |
-| Tue     | 26.01.     | 11:45-12:00     | IC         | Em R.               |
-| Tue     | 26.01.     | 12:00-12:15     | Thesis     | Elias               |
-| Tue     | 26.01.     | 12:15-12:30     | IC         | Christina           |
-| Tue     | 26.01      | 12:30-12:40     | Thesis     | Emmanuel            |
-| Tue     | 26.01      | 12:40-12:50     | Thesis     | Ben                 
-| Tue     | 26.01.     | 12:50-12:55     | Thesis     | Stefan Meiwald      |
-| :------ | :--------- | :-------------- | :--------- | :------------------ |
-| Tue     | 02.02.     | 11:45-11:55     | Thesis     | Sascha Feldmann     |
-| Tue     | 02.02.     | 11:55-12:05     | Thesis     | Martin B.           |
-| Tue     | 02.02.     | 12:05-12:15     | Thesis     | Asiel               |
-| Tue     | 02.02.     | 12:15-12:25     |  Thesis    |  Materne            |
-| :----   | :-------   | :------------   | :-------   | :----------------   |
-| Tue     | 09.02.     | 11:35-11:45     |    IC2     |  G. J.              |
-| Tue     | 09.02.     | 11:45-11:55     |  Thesis    |  H. Ben Amor        |
-| Tue     | 09.02.     | 11:55-12:05     |    IC      |  Tobias Scheck      |
-| Tue     | 09.02.     | 12:05-12:15     |  Thesis    |  Asiel              |
-| Tue     | 09.02.     | 12:15-12:25     |   Thesis   | Materne             |
+| Day   | Date     | Time          | Comment  | Name              |
+|:------|:---------|:--------------|:---------|:------------------|
+| Tue   | 09.02.   | 11:00-11:10   |          |                   |
+| Tue   | 09.02.   | 11:10-11:20   |          |                   |
+| Tue   | 09.02.   | 11:20-11:30   |          |                   |
+| Tue   | 09.02.   | 11:35-11:45   | IC2      | G. J.             |
+| Tue   | 09.02.   | 11:45-11:55   | Thesis   | H. Ben Amor       |
+| Tue   | 09.02.   | 11:55-12:05   | IC       | Tobias Scheck     |
+| Tue   | 09.02.   | 12:05-12:15   | Thesis   | Asiel             |
+| Tue   | 09.02.   | 12:15-12:25   | Thesis   | Materne           |
+| :---- | :------- | :------------ | :------- | :---------------- |
+
+## Wednesday, 10/2/16: 14:00-15:00 - mainly for Bachelor/Masters Theses
+
+| Day | Date   | Time | Comment | Name |
+|:----|:-------|:-----|:--------|:-----|
+| Wed | 10.02. |      |         |      |
+| Wed | 10.02. |      |         |      |
+
+## Regular Office Hours
+| Day   | Date     | Time          | Comment  | Name              |
+|:------|:---------|:--------------|:---------|:------------------|
+| Tue   | 09.02.   | 11:35-11:50   |          |                   |
+| Tue   | 09.02.   | 11:50-12:05   |          |                   |
+| Tue   | 09.02.   | 12:05-12:20   |          |                   |
+| Tue   | 09.02.   | 12:20-12:30   |          |                   |
+| :---- | :------- | :------------ | :------- | :---------------- |
+
+
+## Friday, 19/2/16: 13:00-14:00 - mainly for Bachelor/Masters Theses
+
+| Day | Date   | Time | Comment | Name |
+|:----|:-------|:-----|:--------|:-----|
+| Fri | 19.02. |      |         |      |
+| Fri | 19.02. |      |         |      |
+
 
 # Notes
 This wiki page is here to ease coordinating appointments with bachelor and master students and others (Independent Courseworks, Presentations). [Back to my Homepage](http://bkleinen.github.io/)
