@@ -31,6 +31,8 @@ neue einzurichten, notfalls über Skype.
 |:----|:-------|:-----|:--------|:-----|
 | Wed | 10.02. |      |         |      |
 | Wed | 10.02. |      |         |      |
+| Wed | 10.02. |      |         |      |
+| Wed | 10.02. |      |         |      |
 
 ## Regular Office Hours
 | Day   | Date     | Time          | Comment  | Name              |
@@ -46,6 +48,8 @@ neue einzurichten, notfalls über Skype.
 
 | Day | Date   | Time | Comment | Name |
 |:----|:-------|:-----|:--------|:-----|
+| Fri | 19.02. |      |         |      |
+| Fri | 19.02. |      |         |      |
 | Fri | 19.02. |      |         |      |
 | Fri | 19.02. |      |         |      |
 
