@@ -15,7 +15,7 @@ neue einzurichten, notfalls über Skype.
 
 | Day   | Date     | Time          | Comment  | Name              |
 |:------|:---------|:--------------|:---------|:------------------|
-| Tue   | 09.02.   | 11:00-11:10   | Thesis   | M. Seifarth       |
+| Tue   | 09.02.   | 11:00-11:10   |          |                   |
 | Tue   | 09.02.   | 11:10-11:20   | Thesis   | Ben Tiden         |
 | Tue   | 09.02.   | 11:20-11:30   | Thesis   | Wendy             |
 | Tue   | 09.02.   | 11:35-11:45   | IC2      | G. J.             |
@@ -27,12 +27,12 @@ neue einzurichten, notfalls über Skype.
 
 ## Wednesday, 10/2/16: 14:00-15:00 - mainly for Bachelor/Masters Theses
 
-| Day | Date   | Time | Comment | Name |
-|:----|:-------|:-----|:--------|:-----|
-| Wed | 10.02. |      |         |      |
-| Wed | 10.02. |      |         |      |
-| Wed | 10.02. |      |         |      |
-| Wed | 10.02. |      |         |      |
+| Day | Date   | Time        | Comment | Name        |
+|:----|:-------|:------------|:--------|:------------|
+| Wed | 10.02. | 14:00-14:30 | Thesis  | M. Seifarth |
+| Wed | 10.02. |             |         |             |
+| Wed | 10.02. |             |         |             |
+| Wed | 10.02. |             |         |             |
 
 ## Regular Office Hours
 | Day   | Date     | Time          | Comment  | Name              |
