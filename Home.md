@@ -15,7 +15,7 @@ neue einzurichten, notfalls über Skype.
 
 | Day   | Date     | Time          | Comment  | Name              |
 |:------|:---------|:--------------|:---------|:------------------|
-| Tue   | 09.02.   | 11:00-11:10   |          |                   |
+| Tue   | 09.02.   | 11:00-11:10   | Thesis   | M. Seifarth       |
 | Tue   | 09.02.   | 11:10-11:20   | Thesis   | Ben Tiden         |
 | Tue   | 09.02.   | 11:20-11:30   | Thesis   | Wendy             |
 | Tue   | 09.02.   | 11:35-11:45   | IC2      | G. J.             |
