@@ -19,7 +19,7 @@ neue einzurichten, notfalls über Skype.
 | Tue   | 09.02.   | 11:10-11:20   | Thesis   | Ben Tiden         |
 | Tue   | 09.02.   | 11:20-11:30   | Thesis   | Wendy             |
 | Tue   | 09.02.   | 11:35-11:45   | IC2      | G. J.             |
-| Tue   | 09.02.   | 11:45-11:55   | Thesis   | EK                  |
+| Tue   | 09.02.   | 11:45-11:55   |          |                   |
 | Tue   | 09.02.   | 11:55-12:05   | IC       | Tobias Scheck     |
 | Tue   | 09.02.   | 12:05-12:15   | Thesis   | lhaase            |
 | Tue   | 09.02.   | 12:15-12:25   | Thesis   | Materne           |
@@ -31,7 +31,7 @@ neue einzurichten, notfalls über Skype.
 |:----|:-------|:------------|:--------|:------------|
 | Wed | 10.02. | 14:00-14:30 | Thesis  | M. Seifarth |
 | Wed | 10.02. |             |         |             |
-| Wed | 10.02. |             |         |             |
+| Wed | 10.02. | 14:30-14:45 | Thesis_B| EK          |
 | Wed | 10.02. |             |         |             |
 
 ## Regular Office Hours
