@@ -46,12 +46,12 @@ neue einzurichten, notfalls über Skype.
 
 ## Friday, 19/2/16: 13:00-14:00 - mainly for Bachelor/Masters Theses
 
-| Day | Date   | Time | Comment | Name |
-|:----|:-------|:-----|:--------|:-----|
-| Fri | 19.02. |      |         |      |
-| Fri | 19.02. |      |         |      |
-| Fri | 19.02. |      |         |      |
-| Fri | 19.02. |      |         |      |
+| Day | Date   | Time        | Comment | Name   |
+|:----|:-------|:------------|:--------|:-------|
+| Fri | 19.02. | 13:00-13:15 | Thesis  | Deniz  |
+| Fri | 19.02. |             |         |        |
+| Fri | 19.02. |             |         |        |
+| Fri | 19.02. |             |         |        |
 
 
 # Notes
