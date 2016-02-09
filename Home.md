@@ -49,7 +49,7 @@ neue einzurichten, notfalls über Skype.
 | Day | Date   | Time        | Comment | Name   |
 |:----|:-------|:------------|:--------|:-------|
 | Fri | 19.02. | 13:00-13:15 | Thesis  | Deniz  |
-| Fri | 19.02. |             |         |        |
+| Fri | 19.02. | 13:15-13:30 | Thesis  | Materne|
 | Fri | 19.02. |             |         |        |
 | Fri | 19.02. |             |         |        |
 
