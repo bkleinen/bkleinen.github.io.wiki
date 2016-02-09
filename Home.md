@@ -29,8 +29,8 @@ neue einzurichten, notfalls über Skype.
 
 | Day | Date   | Time        | Comment | Name        |
 |:----|:-------|:------------|:--------|:------------|
-| Wed | 10.02. | 14:00-14:30 | Thesis  | M. Seifarth |
-| Wed | 10.02. |             |         |             |
+| Wed | 10.02. | 14:00-14:15 | Thesis  | M. Seifarth |
+| Wed | 10.02. | 14:15-14:30 | Thesis  | Materne     |
 | Wed | 10.02. | 14:30-14:45 | Thesis_B| EK          |
 | Wed | 10.02. | 14:45-15:00 | B-Thesis| lhaase      |
 
