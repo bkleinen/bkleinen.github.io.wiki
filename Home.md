@@ -50,7 +50,7 @@ neue einzurichten, notfalls über Skype.
 |:----|:-------|:------------|:--------|:-------|
 | Fri | 19.02. | 13:00-13:15 | Thesis  | Deniz  |
 | Fri | 19.02. | 13:15-13:30 | Thesis  | Materne|
-| Fri | 19.02. |             |         |        |
+| Fri | 19.02. | 13:30-13:45 | Thesis  | Christian N.|
 | Fri | 19.02. |             |         |        |
 
 
