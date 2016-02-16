@@ -36,6 +36,7 @@ neue einzurichten, notfalls über Skype.
 | Fri | 19.02. | 13:15-13:30 | Thesis  | Materne|
 | Fri | 19.02. | 13:30-13:45 | Thesis  | Christian N.|
 | Fri | 19.02. | 13:45-14:00 | Thesis  | Felix G.|
+| Fri | 19.02. | 14:00-14:15 | Thesis  | Asiel  |
 
 
 # Notes
