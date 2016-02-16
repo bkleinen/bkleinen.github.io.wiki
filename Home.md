@@ -13,28 +13,8 @@ neue einzurichten, notfalls über Skype.
 
 <span color="red">Please check back here shortly before in case I needed to reschedule.</span>
 
-| Day   | Date     | Time          | Comment  | Name              |
-|:------|:---------|:--------------|:---------|:------------------|
-| Tue   | 09.02.   | 11:00-11:10   | M-Thesis | H. Ben Amor       |
-| Tue   | 09.02.   | 11:10-11:20   | Thesis   | Maximilian Beyer  |
-| Tue   | 09.02.   | 11:20-11:30   | Thesis   | Wendy             |
-| Tue   | 09.02.   | 11:35-11:45   | IC2      | G. J.             |
-| Tue   | 09.02.   | 11:45-11:55   | Thesis   | Trinks            |
-| Tue   | 09.02.   | 11:55-12:05   | IC       | Tobias Scheck     |
-| Tue   | 09.02.   | 12:05-12:15   | Thesis   | lhaase            |
-| Tue   | 09.02.   | 12:15-12:25   | Thesis   | Materne           |
-| :---- | :------- | :------------ | :------- | :---------------- |
-
-## Wednesday, 10/2/16: 14:00-15:00 - mainly for Bachelor/Masters Theses
-
-| Day | Date   | Time        | Comment | Name        |
-|:----|:-------|:------------|:--------|:------------|
-| Wed | 10.02. | 14:00-14:15 | Thesis  | M. Seifarth |
-| Wed | 10.02. | 14:15-14:30 | Thesis  | Materne     |
-| Wed | 10.02. | 14:30-14:45 | Thesis_B| EK          |
-| Wed | 10.02. | 14:45-15:00 | B-Thesis| lhaase      |
-
 ## Regular Office Hours
+- müssen ausfallen wegen Krankheit! Bitte tragen Sie sich am Freitag oder kommende Woche ein.
 | Day   | Date     | Time          | Comment  | Name              |
 |:------|:---------|:--------------|:---------|:------------------|
 | Tue   | 16.02.   | 11:35-11:50   | IC1      | Stefan, Michel    |
