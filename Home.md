@@ -13,8 +13,12 @@ neue einzurichten, notfalls über Skype.
 
 <span color="red">Please check back here shortly before in case I needed to reschedule.</span>
 
+
 ## Regular Office Hours
+
+
 - müssen ausfallen wegen Krankheit! Bitte tragen Sie sich am Freitag oder kommende Woche ein.
+
 | Day   | Date     | Time          | Comment  | Name              |
 |:------|:---------|:--------------|:---------|:------------------|
 | Tue   | 16.02.   | 11:35-11:50   | IC1      | Stefan, Michel    |
