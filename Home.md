@@ -44,7 +44,7 @@ neue einzurichten, notfalls über Skype.
 | Fri | 23.02. | 11:30-11:45 | Thesis  | Moreno  |
 | Fri | 23.02. | 11:45-12:00 | Thesis  ||
 | Fri | 23.02. | 12:00-12:15 | Thesis  ||
-| Fri | 23.02. | 12:15-12:30 | Thesis  | Simon |
+| Fri | 23.02. | 12:15-12:30 | IC  | Simon |
 
 # Notes
 This wiki page is here to ease coordinating appointments with bachelor and master students and others (Independent Courseworks, Presentations). [Back to my Homepage](http://bkleinen.github.io/)
