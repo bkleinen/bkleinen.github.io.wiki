@@ -35,14 +35,13 @@ neue einzurichten, notfalls über Skype.
 | Fri | 19.02. | 13:15-13:30 | Thesis  | Materne|
 | Fri | 19.02. | 13:30-13:45 | Thesis  | Christian N.|
 | Fri | 19.02. | 13:45-14:00 | Thesis  | Felix G.|
-| Fri | 19.02. | 14:00-14:15 | Thesis  | Asiel  |
 
 ## Tuesdays, 23/2/16: 11:30-12:30 - mainly for Bachelor/Masters Theses
 
 | Day | Date   | Time        | Comment | Name   |
 |:----|:-------|:------------|:--------|:-------|
 | Fri | 23.02. | 11:30-11:45 | Thesis  | Moreno  |
-| Fri | 23.02. | 11:45-12:00 | Thesis  ||
+| Fri | 23.02. | 11:45-12:00 | Thesis  | Asiel  |
 | Fri | 23.02. | 12:00-12:15 | Thesis  ||
 | Fri | 23.02. | 12:15-12:30 | IC  | Simon |
 
