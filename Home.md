@@ -40,7 +40,7 @@ neue einzurichten, notfalls über Skype.
 
 | Day | Date   | Time        | Comment | Name   |
 |:----|:-------|:------------|:--------|:-------|
-| Fri | 23.02. | 11:30-11:45 | Thesis  | |
+| Fri | 23.02. | 11:30-11:45 | IC  | Michel |
 | Fri | 23.02. | 11:45-12:00 | Thesis  | Asiel  |
 | Fri | 23.02. | 12:00-12:15 | Thesis  | Felix G.|
 | Fri | 23.02. | 12:15-12:30 | IC  | Simon |
