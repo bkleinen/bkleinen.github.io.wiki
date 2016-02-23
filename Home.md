@@ -14,36 +14,25 @@ neue einzurichten, notfalls über Skype.
 <span color="red">Please check back here shortly before in case I needed to reschedule.</span>
 
 
-## Regular Office Hours
-
-
-- müssen ausfallen wegen Krankheit! Bitte tragen Sie sich am Freitag oder kommende Woche ein.
-
-| Day   | Date     | Time          | Comment  | Name              |
-|:------|:---------|:--------------|:---------|:------------------|
-| Tue   | 16.02.   | 11:35-11:50   | IC1      | Stefan, Michel    |
-| Tue   | 16.02.   | 11:50-12:05   | Thesis   | Asiel             |
-| Tue   | 16.02.   | 12:05-12:20   | Thesis   | Wendy             |
-| Tue   | 16.02.   | 12:20-12:30   | IC1      | Simon             |
-| :---- | :------- | :------------ | :------- | :---------------- |
-
-## Friday, 19/2/16: 13:00-14:00 - mainly for Bachelor/Masters Theses
-
-| Day | Date   | Time        | Comment | Name   |
-|:----|:-------|:------------|:--------|:-------|
-| Fri | 19.02. | 13:00-13:15 | Thesis  | Deniz  |
-| Fri | 19.02. | 13:15-13:30 | Thesis  | Materne|
-| Fri | 19.02. | 13:30-13:45 | Thesis  | Christian N.|
-| Fri | 19.02. | 13:45-14:00 | | |
 
 ## Tuesdays, 23/2/16: 11:30-12:30 - mainly for Bachelor/Masters Theses
 
-| Day | Date   | Time        | Comment | Name   |
-|:----|:-------|:------------|:--------|:-------|
-| Fri | 23.02. | 11:30-11:45 | IC  | Michel |
-| Fri | 23.02. | 11:45-12:00 | Thesis  | Asiel  |
-| Fri | 23.02. | 12:00-12:15 | Thesis  | Felix G.|
-| Fri | 23.02. | 12:15-12:30 | IC  | Simon |
+| Day | Date   | Time        | Comment | Name     |
+|:----|:-------|:------------|:--------|:---------|
+| Fri | 23.02. | 11:30-11:45 | IC      | Michel   |
+| Fri | 23.02. | 11:45-12:00 | Thesis  | Asiel    |
+| Fri | 23.02. | 12:00-12:15 | Thesis  | Felix G. |
+| Fri | 23.02. | 12:15-12:30 | IC      | Simon    |
+
+
+## Friday, 26/2/16: 12:00-13:00 - mainly for Bachelor/Masters Theses
+
+| Day | Date   | Time         | Comment | Name |
+|:----|:-------|:-------------|:--------|:-----|
+| Fri | 19.02. | 12 :00-12:15 |         |      |
+| Fri | 19.02. | 12:15-12:30  |         |      |
+| Fri | 19.02. | 12:30-12:45  |         |      |
+| Fri | 19.02. | 12:45-13:00  |         |      |
 
 # Notes
 This wiki page is here to ease coordinating appointments with bachelor and master students and others (Independent Courseworks, Presentations). [Back to my Homepage](http://bkleinen.github.io/)
