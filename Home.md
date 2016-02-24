@@ -32,7 +32,7 @@ neue einzurichten, notfalls über Skype.
 | Fri | 19.02. | 12 :00-12:15 | Thesis  | Asiel|
 | Fri | 19.02. | 12:15-12:30  |         |      |
 | Fri | 19.02. | 12:30-12:45  |         |      |
-| Fri | 19.02. | 12:45-13:00  |         |      |
+| Fri | 19.02. | 12:45-13:00  | Thesis  | Marco|
 
 # Notes
 This wiki page is here to ease coordinating appointments with bachelor and master students and others (Independent Courseworks, Presentations). [Back to my Homepage](http://bkleinen.github.io/)
