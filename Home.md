@@ -32,6 +32,8 @@ neue einzurichten, notfalls über Skype.
 | Fri | 26.02. | 12:00-12:15 | Thesis  | Asiel|
 | Fri | 26.02. | 12:15-12:45  | Thesis  | Materne|
 | Fri | 26.02. | 12:45-13:00  | Thesis  | Marco|
+| Fri | 26.02. | 13:00-13:15  |  ||
+| Fri | 26.02. | 13:15-13:30  |  ||
 
 # Notes
 This wiki page is here to ease coordinating appointments with bachelor and master students and others (Independent Courseworks, Presentations). [Back to my Homepage](http://bkleinen.github.io/)
