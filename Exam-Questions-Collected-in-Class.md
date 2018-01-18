@@ -10,5 +10,5 @@
 * 1 wtat2-04-scrum-intro Datei
 * 7 wtat2-05-continuous-integration-and-deployment
 * 1 wtat2-06-security
-* 3 wtat2-07-external-apis
+* 3 [wtat2-07-external-apis](07---External-APIs)
 * 3 introduction-to-ruby
