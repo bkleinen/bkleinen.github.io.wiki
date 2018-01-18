@@ -16,15 +16,15 @@
 Describe briefly what is meant by Continuous Integration
 = Software Development practice, where each team member integrates his work frequently (at least daily)  Multiple Integrations per day
 
-* •	Each integration is verified by an automated build including tests. 
-* •	The person who wants to push is responsible to deal with merge conflicts
+*	Each integration is verified by an automated build including tests. 
+*	The person who wants to push is responsible to deal with merge conflicts
 Name 6 practices from CI
-* •	Maintain a single source repository
-* •	Automate the Build
-* •	Make your build self-testing
-* •	Everyone commits to the mainline every day
-* •	Every commit should build the mainline on an integration machine
-* •	Fix broken builds immediately
+*	Maintain a single source repository
+*	Automate the Build
+*	Make your build self-testing
+*	Everyone commits to the mainline every day
+*	Every commit should build the mainline on an integration machine
+*	Fix broken builds immediately
 
 What is Heroku?
 = cloud platform as a service, supports several programming languages
@@ -35,10 +35,10 @@ What is the difference between deployment, integration, delivery
 *   Delivery: Push automatically after new feature is ready
 
 Name 4 pros of CI
-* •	Significantly reduced integrations problems
-* •	Develop cohesive software more rapidly
-* •	Minimize maintenance 
-* •	Increase focus
+*	Significantly reduced integrations problems
+*	Develop cohesive software more rapidly
+*	Minimize maintenance 
+*	Increase focus
 
 
  
