@@ -15,7 +15,7 @@
 
 ## 1. Describe briefly what is meant by Continuous Integration
 = Software Development practice, where each team member integrates his work frequently (at least daily) 
-*       Multiple Integrations per day
+*	Multiple Integrations per day
 *	Each integration is verified by an automated build including tests. 
 *	The person who wants to push is responsible to deal with merge conflicts
 
@@ -31,9 +31,9 @@
 = cloud platform as a service, supports several programming languages
 
 ## 4. What is the difference between deployment, integration, delivery 
-*   Integration: Automated push after time
-*   Deployment: Push manually after new feature is ready 
-*   Delivery: Push automatically after new feature is ready
+       Integration: Automated push after time
+       Deployment: Push manually after new feature is ready 
+       Delivery: Push automatically after new feature is ready
 
 ## 5. Name 4 pros of CI
 *	Significantly reduced integrations problems
