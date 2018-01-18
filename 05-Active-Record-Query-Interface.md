@@ -5,3 +5,4 @@
 5. Nenne zwei Codebeispiele wie Berechnungen in Queries gemacht werden können.
 6. Was ist der Unterschied zwischen SQLite and Postgres?
 7. Finde in der Tabelle Künstler den Künstler mit der ID 10.
+8. Wofür wird ein join von Tabellen benötigt?
