@@ -1,4 +1,4 @@
-1.	Explain the basic MVC architecture within a Rails application?
+1.	Explain the basic MVC architecture within a Rails application? ¯\_(ツ)_/¯
 
 2.	What is an Active Record and what does it do?
 
