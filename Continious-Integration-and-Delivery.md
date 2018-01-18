@@ -14,7 +14,8 @@
 # Answers
 
 ## 1. Describe briefly what is meant by Continuous Integration
-## = Software Development practice, where each team member integrates his work frequently (at least daily)  Multiple Integrations per day
+= Software Development practice, where each team member integrates his work frequently (at least daily) 
+*       Multiple Integrations per day
 *	Each integration is verified by an automated build including tests. 
 *	The person who wants to push is responsible to deal with merge conflicts
 
