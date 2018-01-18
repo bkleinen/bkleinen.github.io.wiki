@@ -4,3 +4,4 @@
 4. Wieso sollte man Client.where("first_name LIKE '%#{params[:first_name]}%'") Query nicht nutzen ?
 5. Nenne zwei Codebeispiele wie Berechnungen in Queries gemacht werden können.
 6. Was ist der Unterschied zwischen SQLite and Postgres?
+7. Finde in der Tabelle Künstler den Künstler mit der ID 10.
