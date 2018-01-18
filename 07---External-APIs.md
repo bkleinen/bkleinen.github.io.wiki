@@ -5,3 +5,5 @@
 3. How can you try out an external API before committing to use it in your app?
 
 4. There is no gem for the API you chose. How do you make requests and get the desired data?
+
+ANSWERS BELOW
