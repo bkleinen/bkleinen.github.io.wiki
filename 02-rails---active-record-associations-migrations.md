@@ -10,14 +10,21 @@ E: has_one :through
 F: has_and_belongs_to_many
 
 1 - 1:n
+
 2 - n:m
+
 3 - 1:1
 
 A:
+
 B:
+
 C:
+
 D:
+
 E:
+
 F:
 
 
