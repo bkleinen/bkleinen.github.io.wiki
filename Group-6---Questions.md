@@ -6,7 +6,8 @@
 
 4.	What command do you need to use to create an Article model with the title attribute of String?
 
-
+<br/>
+<br/>
 
 
 
