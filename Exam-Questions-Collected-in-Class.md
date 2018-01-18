@@ -11,4 +11,4 @@
 * 7 wtat2-05-continuous-integration-and-deployment
 * 1 wtat2-06-security [Gruppe 1 Security]
 * 3 [wtat2-07-external-apis](07---External-APIs)
-* 3 introduction-to-ruby
+* 3 [introduction-to-ruby](03-Introduction-to-Ruby)
