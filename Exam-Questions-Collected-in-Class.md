@@ -1,10 +1,10 @@
 * Example link to page: [Questions1](Questions1)
-* 6 [Getting Started with Rails](http://guides.rubyonrails.org/getting_started.html)    
+* 6 [Getting Started with Rails](http://guides.rubyonrails.org/getting_started.html)    [Group 6 Questions](Group 6 Questions)
+* 6 wtat2-01-rails-01-intro
 * 2 [Active Record Basics](http://guides.rubyonrails.org/active_record_basics.html)     
 * 2 [Active Record Associations](http://guides.rubyonrails.org/association_basics.html)
 * 5 [Rails Guides: Active Record Query Interface](http://guides.rubyonrails.org/active_record_querying.html)
 * 5 or Chapter 4, rails-apb-chapter4
-* 6 wtat2-01-rails-01-intro
 * 4 wtat2-02-rails-02-active-record-associations-migrations
 * 4 wtat2-03-ruby
 * 1 wtat2-04-scrum-intro Datei
